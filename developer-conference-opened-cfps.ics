@@ -2,1168 +2,8 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:DCA
 BEGIN:VEVENT
-UID:TechReady@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260325
-LOCATION:Nantes (France)
-SUMMARY:TechReady
-URL:https://conference-hall.io/techready
-DESCRIPTION:CFP Opened Until: 25-March-2026\nCFP Link: https://conference-h
- all.io/techready\nEvent: https://techready.live/
-END:VEVENT
-BEGIN:VEVENT
-UID:Developers Up North Conference@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260325
-LOCATION:Hull (UK)
-SUMMARY:Developers Up North Conference
-URL:https://www.developersupnorth.co.uk/submit-talk
-DESCRIPTION:CFP Opened Until: 25-March-2026\nCFP Link: https://www.develope
- rsupnorth.co.uk/submit-talk\nEvent: https://www.hullfrontend.co.uk/#events
-END:VEVENT
-BEGIN:VEVENT
-UID:Build with AI Kigali 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260326
-LOCATION:Kigali (Rwanda)
-SUMMARY:Build with AI Kigali 2026
-URL:https://sessionize.com/build-with-ai-kigali-2026/
-DESCRIPTION:CFP Opened Until: 26-March-2026\nCFP Link: https://sessionize.c
- om/build-with-ai-kigali-2026/\nEvent: https://gdg.community.dev/events/deta
- ils/google-gdg-kigali-presents-build-with-ai-study-jam-1/
-END:VEVENT
-BEGIN:VEVENT
-UID:Agile Tour Rennes 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260326
-LOCATION:Rennes (France)
-SUMMARY:Agile Tour Rennes 2026
-URL:https://sessionize.com/agile-tour-rennes-2026/
-DESCRIPTION:CFP Opened Until: 26-March-2026\nCFP Link: https://sessionize.c
- om/agile-tour-rennes-2026/\nEvent: https://agiletour.agilerennes.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:Engineering the Invisible: Platforms Behind Production@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260327
-LOCATION:Online
-SUMMARY:Engineering the Invisible: Platforms Behind Production
-URL:https://sessionize.com/engineering-the-Invisible
-DESCRIPTION:CFP Opened Until: 27-March-2026\nCFP Link: https://sessionize.c
- om/engineering-the-Invisible\nEvent: https://community.cncf.io/events/detai
- ls/cncf-cloud-native-kolkata-presents-engineering-the-invisible-platforms-b
- ehind-production/
-END:VEVENT
-BEGIN:VEVENT
-UID:BuildwithAI Harare Physical Meetup@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260327
-LOCATION:Harare (Zimbabwe)
-SUMMARY:BuildwithAI Harare Physical Meetup
-URL:https://sessionize.com/buildwithai-harare-physical-meetup/
-DESCRIPTION:CFP Opened Until: 27-March-2026\nCFP Link: https://sessionize.c
- om/buildwithai-harare-physical-meetup/\nEvent: https://gdg.community.dev/ev
- ents/details/google-gdg-harare-presents-buildwithai-harare-physical-meetup/
-END:VEVENT
-BEGIN:VEVENT
-UID:AI Spring Jam@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260327
-LOCATION:Antwerp (Belgium)
-SUMMARY:AI Spring Jam
-URL:https://sessionize.com/ai-spring-jam
-DESCRIPTION:CFP Opened Until: 27-March-2026\nCFP Link: https://sessionize.c
- om/ai-spring-jam\nEvent: https://globalai.community/chapters/antwerp/events
- /ai-spring-jam/
-END:VEVENT
-BEGIN:VEVENT
-UID:M365 Community Day St. Louis@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260327
-LOCATION:St. Louis, MO (USA)
-SUMMARY:M365 Community Day St. Louis
-URL:https://sessionize.com/m365-community-day-st-louis
-DESCRIPTION:CFP Opened Until: 27-March-2026\nCFP Link: https://sessionize.c
- om/m365-community-day-st-louis\nEvent: https://www.communitydays.org/event/
- 2026-05-01/m365-community-day-st-louis
-END:VEVENT
-BEGIN:VEVENT
-UID:Memphis Microsoft Community Days 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260327
-LOCATION:Memphis (USA)
-SUMMARY:Memphis Microsoft Community Days 2026
-URL:https://sessionize.com/memphis2026
-DESCRIPTION:CFP Opened Until: 27-March-2026\nCFP Link: https://sessionize.c
- om/memphis2026\nEvent: https://www.communitydays.org/event/2025-10-02/memph
- is-microsoft-community-days-2025
-END:VEVENT
-BEGIN:VEVENT
-UID:AI DevSummit New York 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260327
-LOCATION:New York, NY (USA)
-SUMMARY:AI DevSummit New York 2026
-URL:https://sessionize.com/ai-devsummit-new-york-2026/
-DESCRIPTION:CFP Opened Until: 27-March-2026\nCFP Link: https://sessionize.c
- om/ai-devsummit-new-york-2026/\nEvent: https://aidevsummit.co/new-york
-END:VEVENT
-BEGIN:VEVENT
-UID:DeveloperWeek New York 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260327
-LOCATION:New York, NY (USA)
-SUMMARY:DeveloperWeek New York 2026
-URL:https://sessionize.com/developerweek-new-york-2026
-DESCRIPTION:CFP Opened Until: 27-March-2026\nCFP Link: https://sessionize.c
- om/developerweek-new-york-2026\nEvent: https://www.developerweek.com/newyor
- k/
-END:VEVENT
-BEGIN:VEVENT
-UID:Beam Summit 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260327
-LOCATION:New York, NY (USA)
-SUMMARY:Beam Summit 2026
-URL:https://sessionize.com/beamsummit-2026
-DESCRIPTION:CFP Opened Until: 27-March-2026\nCFP Link: https://sessionize.c
- om/beamsummit-2026\nEvent: https://beamsummit.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:P99 CONF 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260327
-LOCATION:Online
-SUMMARY:P99 CONF 2026
-URL:https://sessionize.com/p99-conf-2026
-DESCRIPTION:CFP Opened Until: 27-March-2026\nCFP Link: https://sessionize.c
- om/p99-conf-2026\nEvent: https://www.p99conf.io/
-END:VEVENT
-BEGIN:VEVENT
-UID:3T - Tourism, Travel & Tech 26@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260328
-LOCATION:Zagreb (Croatia)
-SUMMARY:3T - Tourism, Travel & Tech 26
-URL:https://sessionize.com/3t-tourism-travel-tech-26
-DESCRIPTION:CFP Opened Until: 28-March-2026\nCFP Link: https://sessionize.c
- om/3t-tourism-travel-tech-26\nEvent: https://3t.bug.hr/
-END:VEVENT
-BEGIN:VEVENT
-UID:Prairie Dev Con 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260328
-LOCATION:Winnipeg, MB (Canada)
-SUMMARY:Prairie Dev Con 2026
-URL:https://sessionize.com/prairiedevcon2026
-DESCRIPTION:CFP Opened Until: 28-March-2026\nCFP Link: https://sessionize.c
- om/prairiedevcon2026\nEvent: https://www.prairiedevcon.com
-END:VEVENT
-BEGIN:VEVENT
-UID:Global Azure Prague 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260329
-LOCATION:Prague (Czechia)
-SUMMARY:Global Azure Prague 2026
-URL:https://sessionize.com/global-azure-prague-2026
-DESCRIPTION:CFP Opened Until: 29-March-2026\nCFP Link: https://sessionize.c
- om/global-azure-prague-2026\nEvent: https://www.globalazure.cz
-END:VEVENT
-BEGIN:VEVENT
-UID:aMP Day Luxembourg 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260329
-LOCATION:Luxembourg (Luxembourg)
-SUMMARY:aMP Day Luxembourg 2026
-URL:https://sessionize.com/ampday-luxembourg-2026/
-DESCRIPTION:CFP Opened Until: 29-March-2026\nCFP Link: https://sessionize.c
- om/ampday-luxembourg-2026/\nEvent: https://bit.ly/aMPDay-Luxembourg-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:aMP Day Luxembourg 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260329
-LOCATION:Luxembourg (Luxembourg)
-SUMMARY:aMP Day Luxembourg 2026
-URL:https://sessionize.com/ampday-luxembourg-2026/
-DESCRIPTION:CFP Opened Until: 29-March-2026\nCFP Link: https://sessionize.c
- om/ampday-luxembourg-2026/\nEvent: https://ampcommunity.online/amp-day-luxe
- mbourg-7-5-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:Infrastructure as a Saturday 2026 Pordenone@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260329
-LOCATION:Pordenone (Italy)
-SUMMARY:Infrastructure as a Saturday 2026 Pordenone
-URL:https://sessionize.com/iaasat2026pn/
-DESCRIPTION:CFP Opened Until: 29-March-2026\nCFP Link: https://sessionize.c
- om/iaasat2026pn/\nEvent: https://iaasat2026pn.1nn0va.it/
-END:VEVENT
-BEGIN:VEVENT
-UID:J-Spring 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260329
-LOCATION:Utrecht (Netherlands)
-SUMMARY:J-Spring 2026
-URL:https://sessionize.com/jspring26
-DESCRIPTION:CFP Opened Until: 29-March-2026\nCFP Link: https://sessionize.c
- om/jspring26\nEvent: https://jspring.nl
-END:VEVENT
-BEGIN:VEVENT
-UID:Finnish Dreamin@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260329
-LOCATION:Helsinki (Finland)
-SUMMARY:Finnish Dreamin
-URL:https://sessionize.com/finnish-dreamin-26
-DESCRIPTION:CFP Opened Until: 29-March-2026\nCFP Link: https://sessionize.c
- om/finnish-dreamin-26\nEvent: https://finnishdreamin.fi
-END:VEVENT
-BEGIN:VEVENT
-UID:VoxxedDays Luxembourg@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260329
-LOCATION:Luxembourg (Luxembourg)
-SUMMARY:VoxxedDays Luxembourg
-URL:https://voxxedlu2026.cfp.dev/
-DESCRIPTION:CFP Opened Until: 29-March-2026\nCFP Link: https://voxxedlu2026
- .cfp.dev/\nEvent: https://luxembourg.voxxeddays.com/fr/
-END:VEVENT
-BEGIN:VEVENT
-UID:Data Saturday Rheinland 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260329
-LOCATION:Augustin (Germany)
-SUMMARY:Data Saturday Rheinland 2026
-URL:https://sessionize.com/data-saturday-rheinland-2026
-DESCRIPTION:CFP Opened Until: 29-March-2026\nCFP Link: https://sessionize.c
- om/data-saturday-rheinland-2026\nEvent: https://datasaturdays.com/Event/202
- 60711-datasaturday0084
-END:VEVENT
-BEGIN:VEVENT
-UID:KubeCon + CloudNativeCon Japan 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260329
-LOCATION:Yokohama (Japan)
-SUMMARY:KubeCon + CloudNativeCon Japan 2026
-URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/program
- /cfp/
-DESCRIPTION:CFP Opened Until: 29-March-2026\nCFP Link: https://events.linux
- foundation.org/kubecon-cloudnativecon-japan/program/cfp/\nEvent: https://ev
- ents.linuxfoundation.org/kubecon-cloudnativecon-japan/
-END:VEVENT
-BEGIN:VEVENT
-UID:Agile Testing Days@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260329
-LOCATION:Potsdam (Germany)
-SUMMARY:Agile Testing Days
-URL:https://agiletestingdays.com/call-for-papers
-DESCRIPTION:CFP Opened Until: 29-March-2026\nCFP Link: https://agiletesting
- days.com/call-for-papers\nEvent: https://agiletestingdays.com
-END:VEVENT
-BEGIN:VEVENT
-UID:AI in The New Era@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260330
-LOCATION:Online
-SUMMARY:AI in The New Era
-URL:https://sessionize.com/ai-in-the-new-era
-DESCRIPTION:CFP Opened Until: 30-March-2026\nCFP Link: https://sessionize.c
- om/ai-in-the-new-era\nEvent: https://aiinthenewera.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:International Women's Day 2026 with WTM Aba@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Aba (Nigeria)
-SUMMARY:International Women's Day 2026 with WTM Aba
-URL:https://sessionize.com/international-womens-day-2026-with-wtm
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/international-womens-day-2026-with-wtm\nEvent: https://luma.com/ipn0fxco
-END:VEVENT
-BEGIN:VEVENT
-UID:Global Azure & Cloud in Focus@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Online
-SUMMARY:Global Azure & Cloud in Focus
-URL:https://sessionize.com/global-azure-cloud-in-focus
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/global-azure-cloud-in-focus\nEvent: https://globalazure.net/events/352b4
- ce1-bcde-4457-be2e-604ee53f8f9f
-END:VEVENT
-BEGIN:VEVENT
-UID:Global Azure Veneto 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Vicenza (Italy)
-SUMMARY:Global Azure Veneto 2026
-URL:https://sessionize.com/global-azure-veneto-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/global-azure-veneto-2026\nEvent: https://veneto.globalazure.it
-END:VEVENT
-BEGIN:VEVENT
-UID:Global Azure Bootcamp 2026 – Greater Toronto Area Edition@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Toronto (Canada)
-SUMMARY:Global Azure Bootcamp 2026 – Greater Toronto Area Edition
-URL:https://sessionize.com/global-azure-bootcamp-2026-Toronto
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/global-azure-bootcamp-2026-Toronto\nEvent: https://www.meetup.com/metro-
- toronto-azure-community/events/297401028/
-END:VEVENT
-BEGIN:VEVENT
-UID:GitHub Copilot Dev Days - Merida@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Merida (Mexico)
-SUMMARY:GitHub Copilot Dev Days - Merida
-URL:https://sessionize.com/github-copilot-dev-days-merida/
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/github-copilot-dev-days-merida/\nEvent: https://www.meetup.com/globalaim
- erida/events/313434798/
-END:VEVENT
-BEGIN:VEVENT
-UID:Global Azure Rio 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Rio de Janeiro (Brazil)
-SUMMARY:Global Azure Rio 2026
-URL:https://sessionize.com/global-azure-rio-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/global-azure-rio-2026\nEvent: https://azureusergroupsbrasil.com.br
-END:VEVENT
-BEGIN:VEVENT
-UID:Gophercamp.cz 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Brno (Czechia)
-SUMMARY:Gophercamp.cz 2026
-URL:https://sessionize.com/gophercamp
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/gophercamp\nEvent: https://gophercamp.cz/
-END:VEVENT
-BEGIN:VEVENT
-UID:Flutter Cuenca@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Cuenca (Ecuador)
-SUMMARY:Flutter Cuenca
-URL:https://sessionize.com/flutter-ecuador-meetup-cuenca
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/flutter-ecuador-meetup-cuenca\nEvent: https://www.meetup.com/flutter-mee
- tup-ecuador/events/313356383/
-END:VEVENT
-BEGIN:VEVENT
-UID:Day of Data Jacksonville 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Jacksonville, FL (USA)
-SUMMARY:Day of Data Jacksonville 2026
-URL:https://sessionize.com/dayofdatajax
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/dayofdatajax\nEvent: https://dayofdata.org/jax
-END:VEVENT
-BEGIN:VEVENT
-UID:M365 Philly 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Malvern, PA (USA)
-SUMMARY:M365 Philly 2026
-URL:https://sessionize.com/m365-philly-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/m365-philly-2026\nEvent: https://communitydays.org/event/2026-05-08/m365
- -philly-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:Threat Detection and Incident Response Summit - Virtual Event@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Online
-SUMMARY:Threat Detection and Incident Response Summit - Virtual Event
-URL:https://sessionize.com/threat-detection-ir-summit
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/threat-detection-ir-summit\nEvent: https://www.securitysummits.com/event
- /threat-intelligence-summit/
-END:VEVENT
-BEGIN:VEVENT
-UID:KCD Czech & Slovak 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Prague (Czechia)
-SUMMARY:KCD Czech & Slovak 2026
-URL:https://sessionize.com/kcd-czech-slovak-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/kcd-czech-slovak-2026\nEvent: https://community.cncf.io/events/details/c
- ncf-kcd-czech-slovak-presents-kcd-czech-amp-slovak-prague-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:AI Power Agents 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Herzliya (Israel)
-SUMMARY:AI Power Agents 2026
-URL:https://sessionize.com/ai-power-agents-2026/
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/ai-power-agents-2026/\nEvent: https://aipoweragentsconf.com
-END:VEVENT
-BEGIN:VEVENT
-UID:Agentic Summit@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Toronto (Canada)
-SUMMARY:Agentic Summit
-URL:https://sessionize.com/agentic-summit
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/agentic-summit\nEvent: https://agenticsummit.org
-END:VEVENT
-BEGIN:VEVENT
-UID:CommunityDays KC 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Kansas City, MO (USA)
-SUMMARY:CommunityDays KC 2026
-URL:https://sessionize.com/communitydayskc-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/communitydayskc-2026\nEvent: https://www.communitydays.info
-END:VEVENT
-BEGIN:VEVENT
-UID:BSides Buffalo 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:New York, NY (USA)
-SUMMARY:BSides Buffalo 2026
-URL:https://sessionize.com/bsides-buffalo-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/bsides-buffalo-2026\nEvent: https://www.bsidesbuffalo.org
-END:VEVENT
-BEGIN:VEVENT
-UID:BSides Albany@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:New York, NY (USA)
-SUMMARY:BSides Albany
-URL:https://sessionize.com/bsides-albany
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/bsides-albany\nEvent: https://bsidesalbany.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:DevLille 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Lille (France)
-SUMMARY:DevLille 2026
-URL:https://conference-hall.io/devlille-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://conference-h
- all.io/devlille-2026\nEvent: https://devlille.fr/
-END:VEVENT
-BEGIN:VEVENT
-UID:Cloud Native Summit 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Munich (Germany)
-SUMMARY:Cloud Native Summit 2026
-URL:https://sessionize.com/cloud-native-summit-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/cloud-native-summit-2026\nEvent: https://cloudnativesummit.de/
-END:VEVENT
-BEGIN:VEVENT
-UID:API Conf Lagos 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Lagos (Nigeria)
-SUMMARY:API Conf Lagos 2026
-URL:https://sessionize.com/api-conf-lagos-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/api-conf-lagos-2026\nEvent: https://apiconf.net/
-END:VEVENT
-BEGIN:VEVENT
-UID:SysAdminDay 2026 in Leipzig@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Leipzig (Germany)
-SUMMARY:SysAdminDay 2026 in Leipzig
-URL:https://sessionize.com/sysadminday-2026-in-leipzig
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/sysadminday-2026-in-leipzig\nEvent: https://www.sysadminday.it/
-END:VEVENT
-BEGIN:VEVENT
-UID:Carolina Code Conference 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Greenville, SC (USA)
-SUMMARY:Carolina Code Conference 2026
-URL:https://sessionize.com/carolina-code-conference-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/carolina-code-conference-2026\nEvent: https://carolina.codes
-END:VEVENT
-BEGIN:VEVENT
-UID:Data Saturday Oslo  2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Oslo (Norway)
-SUMMARY:Data Saturday Oslo  2026
-URL:https://sessionize.com/data-saturday-oslo-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/data-saturday-oslo-2026\nEvent: https://datasaturday.no
-END:VEVENT
-BEGIN:VEVENT
-UID:POUG 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Krakow (Poland)
-SUMMARY:POUG 2026
-URL:https://sessionize.com/poug-2026/
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/poug-2026/\nEvent: https://poug.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:DragonJAR Security Conference 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Medellín (Colombia)
-SUMMARY:DragonJAR Security Conference 2026
-URL:https://www.papercall.io/dragonjarcon2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://www.papercal
- l.io/dragonjarcon2026\nEvent: https://www.dragonjarcon.org
-END:VEVENT
-BEGIN:VEVENT
-UID:AMTSO Cyber Research Conference@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Brussels (Belgium)
-SUMMARY:AMTSO Cyber Research Conference
-URL:https://sessionize.com/amtso-cyber-research-conference-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/amtso-cyber-research-conference-2026\nEvent: https://www.amtso.org/speci
- al-events/amtso-cyber-research-conference-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:WeAreDevelopers World Congress 2026 - North America@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:San Jose, CA (USA)
-SUMMARY:WeAreDevelopers World Congress 2026 - North America
-URL:https://sessionize.com/wearedevelopers-world-congress-2026-us
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/wearedevelopers-world-congress-2026-us\nEvent: https://www.wearedevelope
- rs.com/world-congress-us
-END:VEVENT
-BEGIN:VEVENT
-UID:IIBA Poland Summit 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Warsaw (Poland)
-SUMMARY:IIBA Poland Summit 2026
-URL:https://sessionize.com/iiba-poland-summit-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/iiba-poland-summit-2026\nEvent: https://iibapolandsummit.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:Techbash@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Mount Pocono, PA (USA)
-SUMMARY:Techbash
-URL:https://sessionize.com/techbash-2026/
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/techbash-2026/\nEvent: https://www.techbash.com
-END:VEVENT
-BEGIN:VEVENT
-UID:Lambda World@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Malaga (Spain)
-SUMMARY:Lambda World
-URL:https://confeti.app/events/lambda-world-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://confeti.app/
- events/lambda-world-2026\nEvent: https://www.lambda.world
-END:VEVENT
-BEGIN:VEVENT
-UID:Wey Wey Web@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Malaga (Spain)
-SUMMARY:Wey Wey Web
-URL:https://confeti.app/events/weyweyweb-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://confeti.app/
- events/weyweyweb-2026\nEvent: https://weyweyweb.com
-END:VEVENT
-BEGIN:VEVENT
-UID:CODE BLUE 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Tokyo (Japan)
-SUMMARY:CODE BLUE 2026
-URL:https://sessionize.com/CB26-TRAINING
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/CB26-TRAINING\nEvent: https://codeblue.jp/
-END:VEVENT
-BEGIN:VEVENT
-UID:Swiftsonic '26@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Tennessee (USA)
-SUMMARY:Swiftsonic '26
-URL:https://sessionize.com/swiftsonic-26
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/swiftsonic-26\nEvent: https://www.swiftsonicconf.com
-END:VEVENT
-BEGIN:VEVENT
-UID:Civo Navigate India 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260331
-LOCATION:Bengaluru (India)
-SUMMARY:Civo Navigate India 2026
-URL:https://sessionize.com/civo-navigate-india-2026
-DESCRIPTION:CFP Opened Until: 31-March-2026\nCFP Link: https://sessionize.c
- om/civo-navigate-india-2026\nEvent: https://www.civo.com/navigate/india/202
- 6
-END:VEVENT
-BEGIN:VEVENT
-UID:Devfest Georgia 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:Kutaisi (Georgia)
-SUMMARY:Devfest Georgia 2026
-URL:https://sessionize.com/devfest-georgia-2026
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://sessionize.c
- om/devfest-georgia-2026\nEvent: https://gdg.community.dev/events/details/go
- ogle-gdg-akhaltsikhe-presents-devfest-georgia-2026/cohost-gdg-akhaltsikhe/
-END:VEVENT
-BEGIN:VEVENT
-UID:AWS Community Day Bengaluru 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:Bengaluru (India)
-SUMMARY:AWS Community Day Bengaluru 2026
-URL:https://sessionize.com/aws-community-day-bengaluru-2026
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://sessionize.c
- om/aws-community-day-bengaluru-2026\nEvent: https://acd.awsugblr.in/
-END:VEVENT
-BEGIN:VEVENT
-UID:Devopsdays Feira de Santana@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:Feira de Santana (Brazil)
-SUMMARY:Devopsdays Feira de Santana
-URL:https://docs.google.com/forms/d/e/1FAIpQLSeo2KAYtXixtuEQWbqWrc-5IhAYnZ3
- G8Zz1CJxM4HmzZrTn-Q/viewform
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://docs.google.
- com/forms/d/e/1FAIpQLSeo2KAYtXixtuEQWbqWrc-5IhAYnZ3G8Zz1CJxM4HmzZrTn-Q/view
- form\nEvent: https://devopsdays.org/events/2026-feira-de-santana/welcome/
-END:VEVENT
-BEGIN:VEVENT
-UID:ETHConf@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:New York, NY (USA)
-SUMMARY:ETHConf
-URL:https://ethconf.com/partner
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://ethconf.com/
- partner\nEvent: https://ethconf.com/r/CTECONF
-END:VEVENT
-BEGIN:VEVENT
-UID:Working Software 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:Reggio nell'Emilia (Italy)
-SUMMARY:Working Software 2026
-URL:https://sessionize.com/working-software-2026
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://sessionize.c
- om/working-software-2026\nEvent: https://www.agilemovement.it/workingsoftwa
- re
-END:VEVENT
-BEGIN:VEVENT
-UID:swampUP 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:New York, NY (USA)
-SUMMARY:swampUP 2026
-URL:https://sessionize.com/swampup-2026
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://sessionize.c
- om/swampup-2026\nEvent: http://swampup.jfrog.com
-END:VEVENT
-BEGIN:VEVENT
-UID:ZurichJS Conf 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:Zurich (Switzerland)
-SUMMARY:ZurichJS Conf 2026
-URL:https://conf.zurichjs.com/cfp
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://conf.zurichj
- s.com/cfp\nEvent: https://conf.zurichjs.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:Zurich JS Conf@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:Zurich (Switzerland)
-SUMMARY:Zurich JS Conf
-URL:https://sessionize.com/infobip-shift-2026
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://sessionize.c
- om/infobip-shift-2026\nEvent: https://conf.zurichjs.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:Tech passion day 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:Copenhagen (Denmark)
-SUMMARY:Tech passion day 2026
-URL:https://sessionize.com/tech-passion-day-2026
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://sessionize.c
- om/tech-passion-day-2026\nEvent: https://techpassionday.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:SFK 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:Pristina (Kosovo)
-SUMMARY:SFK 2026
-URL:https://sessionize.com/sfk-2026
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://sessionize.c
- om/sfk-2026\nEvent: https://sfk.flossk.org
-END:VEVENT
-BEGIN:VEVENT
-UID:Fast Flow Conf UK 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:London (UK)
-SUMMARY:Fast Flow Conf UK 2026
-URL:https://sessionize.com/fast-flow-conf-uk-26
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://sessionize.c
- om/fast-flow-conf-uk-26\nEvent: https://www.fastflowconf.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:OWASP Global AppSec USA (SF) 2026 - CFT@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260401
-LOCATION:San Francisco, CA (USA)
-SUMMARY:OWASP Global AppSec USA (SF) 2026 - CFT
-URL:https://sessionize.com/owasp-global-appsec-USA-SF-2026-c
-DESCRIPTION:CFP Opened Until: 01-April-2026\nCFP Link: https://sessionize.c
- om/owasp-global-appsec-USA-SF-2026-c\nEvent: https://owasp.glueup.com/event
- /owasp-2026-global-appsec-usa-san-francisco-ca-167174/
-END:VEVENT
-BEGIN:VEVENT
-UID:FLISoL Cuenca 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260402
-LOCATION:Cuenca (Ecuador)
-SUMMARY:FLISoL Cuenca 2026
-URL:https://sessionize.com/flisol-cuenca
-DESCRIPTION:CFP Opened Until: 02-April-2026\nCFP Link: https://sessionize.c
- om/flisol-cuenca\nEvent: https://flisolcuenca.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:Conand Conf May 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260402
-LOCATION:Andorra la Vella (Andorra)
-SUMMARY:Conand Conf May 2026
-URL:https://sessionize.com/conand-conf-may-2026
-DESCRIPTION:CFP Opened Until: 02-April-2026\nCFP Link: https://sessionize.c
- om/conand-conf-may-2026\nEvent: https://www.conand.ad
-END:VEVENT
-BEGIN:VEVENT
-UID:Chicago Global Azure 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260403
-LOCATION:Chicago, IL (USA)
-SUMMARY:Chicago Global Azure 2026
-URL:https://sessionize.com/chicago-global-azure-2026
-DESCRIPTION:CFP Opened Until: 03-April-2026\nCFP Link: https://sessionize.c
- om/chicago-global-azure-2026\nEvent: https://www.eventbrite.com/e/chicago-g
- lobal-azure-2024-tickets-830534951397
-END:VEVENT
-BEGIN:VEVENT
-UID:Agile Tour Strasbourg 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260403
-LOCATION:Strasbourg (France)
-SUMMARY:Agile Tour Strasbourg 2026
-URL:https://sessionize.com/agile-tour-strasbourg-2026
-DESCRIPTION:CFP Opened Until: 03-April-2026\nCFP Link: https://sessionize.c
- om/agile-tour-strasbourg-2026\nEvent: https://agilestrasbourg.fr/
-END:VEVENT
-BEGIN:VEVENT
-UID:C:\aen\Tech@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260403
-LOCATION:Caen (France)
-SUMMARY:C:\aen\Tech
-URL:https://conference-hall.io/caen-tech
-DESCRIPTION:CFP Opened Until: 03-April-2026\nCFP Link: https://conference-h
- all.io/caen-tech\nEvent: https://caen.tech/
-END:VEVENT
-BEGIN:VEVENT
-UID:ACM Irving Tech Talk April 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260404
-LOCATION:Online
-SUMMARY:ACM Irving Tech Talk April 2026
-URL:https://sessionize.com/acm-irving-tech-talk-april-2026
-DESCRIPTION:CFP Opened Until: 04-April-2026\nCFP Link: https://sessionize.c
- om/acm-irving-tech-talk-april-2026\nEvent: https://irving.acm.org/events/ir
- ving-acm-monthly-tech-talk-march/
-END:VEVENT
-BEGIN:VEVENT
-UID:SQL Saturday Arequipa - 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260404
-LOCATION:Arequipa (Peru)
-SUMMARY:SQL Saturday Arequipa - 2026
-URL:https://sessionize.com/sql-saturday-arq-2026
-DESCRIPTION:CFP Opened Until: 04-April-2026\nCFP Link: https://sessionize.c
- om/sql-saturday-arq-2026\nEvent: https://www.meetup.com/cloudexpertsc/event
- s/313851215/?eventOrigin=group_upcoming_events
-END:VEVENT
-BEGIN:VEVENT
-UID:Code To Cloud Summit 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260404
-LOCATION:Calgary (Canada)
-SUMMARY:Code To Cloud Summit 2026
-URL:https://sessionize.com/code-to-cloud-summit-2026
-DESCRIPTION:CFP Opened Until: 04-April-2026\nCFP Link: https://sessionize.c
- om/code-to-cloud-summit-2026\nEvent: https://www.codetocloud.io/summit
-END:VEVENT
-BEGIN:VEVENT
-UID:AWS Community Day Colombia 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260404
-LOCATION:Bogotá (Colombia)
-SUMMARY:AWS Community Day Colombia 2026
-URL:https://sessionize.com/aws-community-day-colombia-2026
-DESCRIPTION:CFP Opened Until: 04-April-2026\nCFP Link: https://sessionize.c
- om/aws-community-day-colombia-2026\nEvent: https://www.awscommunitydaycolom
- bia.com
-END:VEVENT
-BEGIN:VEVENT
-UID:Global Azure 2026 France - #GlobalAzure@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260405
-LOCATION:Paris (France)
-SUMMARY:Global Azure 2026 France - #GlobalAzure
-URL:https://sessionize.com/global-azure-2026-france
-DESCRIPTION:CFP Opened Until: 05-April-2026\nCFP Link: https://sessionize.c
- om/global-azure-2026-france\nEvent: https://www.meetup.com/azug-fr/events/3
- 13716280/
-END:VEVENT
-BEGIN:VEVENT
-UID:AgentCamp Lagos 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260405
-LOCATION:Lagos (Nigeria)
-SUMMARY:AgentCamp Lagos 2026
-URL:https://sessionize.com/agentcamp-lagos-2026
-DESCRIPTION:CFP Opened Until: 05-April-2026\nCFP Link: https://sessionize.c
- om/agentcamp-lagos-2026\nEvent: https://agentcamplagos.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:DevCon 27 : I.A. & Vibe Coding@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260405
-LOCATION:Paris (France)
-SUMMARY:DevCon 27 : I.A. & Vibe Coding
-URL:https://forms.gle/27JdJx38nTNnJYT16
-DESCRIPTION:CFP Opened Until: 05-April-2026\nCFP Link: https://forms.gle/27
- JdJx38nTNnJYT16\nEvent: https://www.programmez.com
-END:VEVENT
-BEGIN:VEVENT
-UID:AgentCamp Wellington 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260405
-LOCATION:Porirua (New Zealand)
-SUMMARY:AgentCamp Wellington 2026
-URL:https://sessionize.com/agentcamp-wellington-2026
-DESCRIPTION:CFP Opened Until: 05-April-2026\nCFP Link: https://sessionize.c
- om/agentcamp-wellington-2026\nEvent: https://globalai.community/agentcamp/w
- ellington/
-END:VEVENT
-BEGIN:VEVENT
-UID:BC TechDays 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260405
-LOCATION:Antwerp (Belgium)
-SUMMARY:BC TechDays 2026
-URL:https://sessionize.com/bctechdays2026
-DESCRIPTION:CFP Opened Until: 05-April-2026\nCFP Link: https://sessionize.c
- om/bctechdays2026\nEvent: https://bctechdays.com
-END:VEVENT
-BEGIN:VEVENT
-UID:Applied AI Conference 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260405
-LOCATION:Online
-SUMMARY:Applied AI Conference 2026
-URL:https://sessionize.com/applied-ai-conf-2026
-DESCRIPTION:CFP Opened Until: 05-April-2026\nCFP Link: https://sessionize.c
- om/applied-ai-conf-2026\nEvent: https://gdg.community.dev/gdg-chapel-hill/
-END:VEVENT
-BEGIN:VEVENT
-UID:AlmaLinux Day: Los Angeles@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260405
-LOCATION:Los Angeles, CA (USA)
-SUMMARY:AlmaLinux Day: Los Angeles
-URL:https://sessionize.com/almalinux-day-los-angeles
-DESCRIPTION:CFP Opened Until: 05-April-2026\nCFP Link: https://sessionize.c
- om/almalinux-day-los-angeles\nEvent: https://almalinux.org/almalinux-day-lo
- s-angeles-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:IMPACT-THON@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260406
-LOCATION:Santiago de Compostela (Spain)
-SUMMARY:IMPACT-THON
-URL:https://sessionize.com/impact-thon
-DESCRIPTION:CFP Opened Until: 06-April-2026\nCFP Link: https://sessionize.c
- om/impact-thon\nEvent: https://impacthon-web.vercel.app/
-END:VEVENT
-BEGIN:VEVENT
-UID:Delhi Connect Summit 2.0 - Heritage & Women Horizon@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260406
-LOCATION:Gurugram (India)
-SUMMARY:Delhi Connect Summit 2.0 - Heritage & Women Horizon
-URL:https://sessionize.com/delhi-connect-summit-2-0
-DESCRIPTION:CFP Opened Until: 06-April-2026\nCFP Link: https://sessionize.c
- om/delhi-connect-summit-2-0\nEvent: https://www.meetup.com/up-powerbiclub/e
- vents/312431059
-END:VEVENT
-BEGIN:VEVENT
-UID:8.8 Unreal Peru@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260406
-LOCATION:Lima (Peru)
-SUMMARY:8.8 Unreal Peru
-URL:https://www.papercall.io/8dot8unreal-peru
-DESCRIPTION:CFP Opened Until: 06-April-2026\nCFP Link: https://www.papercal
- l.io/8dot8unreal-peru\nEvent: https://unreal.8dot8.org
-END:VEVENT
-BEGIN:VEVENT
-UID:IWD Asaba 26@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260406
-LOCATION:Asaba (Nigeria)
-SUMMARY:IWD Asaba 26
-URL:https://sessionize.com/iwd-asaba-26
-DESCRIPTION:CFP Opened Until: 06-April-2026\nCFP Link: https://sessionize.c
- om/iwd-asaba-26\nEvent: https://gdg.community.dev/e/m9s8qu/
-END:VEVENT
-BEGIN:VEVENT
-UID:8.8 Unreal Perú@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260406
-LOCATION:Miraflores (Peru)
-SUMMARY:8.8 Unreal Perú
-URL:https://www.papercall.io/8dot8-unreal-peru
-DESCRIPTION:CFP Opened Until: 06-April-2026\nCFP Link: https://www.papercal
- l.io/8dot8-unreal-peru\nEvent: https://8dot8.org
-END:VEVENT
-BEGIN:VEVENT
-UID:AgentCon Berlin@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260406
-LOCATION:Berlin (Germany)
-SUMMARY:AgentCon Berlin
-URL:https://sessionize.com/agentcon-berlin
-DESCRIPTION:CFP Opened Until: 06-April-2026\nCFP Link: https://sessionize.c
- om/agentcon-berlin\nEvent: https://agentcon.city/berlin
-END:VEVENT
-BEGIN:VEVENT
-UID:Umbraco Accessibility Awareness Day (UMBRAAD) 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260406
-LOCATION:Online
-SUMMARY:Umbraco Accessibility Awareness Day (UMBRAAD) 2026
-URL:https://sessionize.com/umbraad-2026
-DESCRIPTION:CFP Opened Until: 06-April-2026\nCFP Link: https://sessionize.c
- om/umbraad-2026\nEvent: https://umbraad.com
-END:VEVENT
-BEGIN:VEVENT
-UID:Mobilis In Mobile 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260406
-LOCATION:Nantes (France)
-SUMMARY:Mobilis In Mobile 2026
-URL:https://conference-hall.io/mobilis-in-mobile-2026
-DESCRIPTION:CFP Opened Until: 06-April-2026\nCFP Link: https://conference-h
- all.io/mobilis-in-mobile-2026\nEvent: https://mobilis-in-mobile.io/
-END:VEVENT
-BEGIN:VEVENT
-UID:Build with AI 2026: GDG on Campus University of Eastern Africa, Baraton
-  - Eldoret, Kenya Edition@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260408
-LOCATION:Kapsabet (Kenya)
-SUMMARY:Build with AI 2026: GDG on Campus University of Eastern Africa, Bar
- aton - Eldoret, Kenya Edition
-URL:https://sessionize.com/build-with-ai-2026-gdgoc-ueab
-DESCRIPTION:CFP Opened Until: 08-April-2026\nCFP Link: https://sessionize.c
- om/build-with-ai-2026-gdgoc-ueab\nEvent: https://gdg.community.dev/gdg-on-c
- ampus-university-of-eastern-africa-baraton-eldoret-kenya/
-END:VEVENT
-BEGIN:VEVENT
-UID:SREday Barcelona 2026 Q2@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260408
-LOCATION:Barcelona (Spain)
-SUMMARY:SREday Barcelona 2026 Q2
-URL:https://www.papercall.io/sreday-2026-barcelona-q2
-DESCRIPTION:CFP Opened Until: 08-April-2026\nCFP Link: https://www.papercal
- l.io/sreday-2026-barcelona-q2\nEvent: https://sreday.com/2026-barcelona-q2/
-END:VEVENT
-BEGIN:VEVENT
-UID:International Women's Day Lima 2026 - Break The Pattern@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260409
-LOCATION:Lima (Peru)
-SUMMARY:International Women's Day Lima 2026 - Break The Pattern
-URL:https://sessionize.com/international-womens-day-lima-2026
-DESCRIPTION:CFP Opened Until: 09-April-2026\nCFP Link: https://sessionize.c
- om/international-womens-day-lima-2026\nEvent: https://wtmlima.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:International Women's Day Lima 2026 - Break The Pattern@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260409
-LOCATION:Lima (Peru)
-SUMMARY:International Women's Day Lima 2026 - Break The Pattern
-URL:https://sessionize.com/international-womens-day-lima-2026/
-DESCRIPTION:CFP Opened Until: 09-April-2026\nCFP Link: https://sessionize.c
- om/international-womens-day-lima-2026/\nEvent: https://wtmlima.com/iwd-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:SFeraKon 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260409
-LOCATION:Zagreb (Croatia)
-SUMMARY:SFeraKon 2026
-URL:https://sessionize.com/sferakon-2026
-DESCRIPTION:CFP Opened Until: 09-April-2026\nCFP Link: https://sessionize.c
- om/sferakon-2026\nEvent: https://sferakon.org
-END:VEVENT
-BEGIN:VEVENT
-UID:Global Azure Istanbul 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260410
-LOCATION:Online
-SUMMARY:Global Azure Istanbul 2026
-URL:https://sessionize.com/global-azure-istanbul-2026
-DESCRIPTION:CFP Opened Until: 10-April-2026\nCFP Link: https://sessionize.c
- om/global-azure-istanbul-2026\nEvent: https://www.mshowto.org
-END:VEVENT
-BEGIN:VEVENT
-UID:Ignite Summit 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260410
-LOCATION:Online
-SUMMARY:Ignite Summit 2026
-URL:https://sessionize.com/ignite-summit-2026
-DESCRIPTION:CFP Opened Until: 10-April-2026\nCFP Link: https://sessionize.c
- om/ignite-summit-2026\nEvent: https://ignite-summit.org
-END:VEVENT
-BEGIN:VEVENT
-UID:BSides Aarhus 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260410
-LOCATION:Aarhus (Denmark)
-SUMMARY:BSides Aarhus 2026
-URL:https://sessionize.com/bsides-aarhus-2026
-DESCRIPTION:CFP Opened Until: 10-April-2026\nCFP Link: https://sessionize.c
- om/bsides-aarhus-2026\nEvent: https://bsidesaarhus.dk
-END:VEVENT
-BEGIN:VEVENT
-UID:Tokyo Test Fest@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260410
-LOCATION:Tokyo (Japan)
-SUMMARY:Tokyo Test Fest
-URL:https://tokyotestfest.com/en/cfp_2026/
-DESCRIPTION:CFP Opened Until: 10-April-2026\nCFP Link: https://tokyotestfes
- t.com/en/cfp_2026/\nEvent: https://tokyotestfest.com/en/
-END:VEVENT
-BEGIN:VEVENT
-UID:Global Azure 2026 Indonesia@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260411
-LOCATION:Purwokerto (Indonesia)
-SUMMARY:Global Azure 2026 Indonesia
-URL:https://sessionize.com/global-azure-2026-indonesia
-DESCRIPTION:CFP Opened Until: 11-April-2026\nCFP Link: https://sessionize.c
- om/global-azure-2026-indonesia\nEvent: https://www.eventbrite.com/e/global-
- azure-bootcamp-2026-indonesia-tickets-1982553837898?aff=oddtdtcreator
-END:VEVENT
-BEGIN:VEVENT
-UID:AgentCamp, Pune 2026 (In-Person)@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260411
-LOCATION:Pune (India)
-SUMMARY:AgentCamp, Pune 2026 (In-Person)
-URL:https://sessionize.com/agentcamp-pune-2026
-DESCRIPTION:CFP Opened Until: 11-April-2026\nCFP Link: https://sessionize.c
- om/agentcamp-pune-2026\nEvent: https://www.meetup.com/pune-tech-community/e
- vents/313665954/
-END:VEVENT
-BEGIN:VEVENT
-UID:CyberLab Con 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260411
-LOCATION:Online
-SUMMARY:CyberLab Con 2026
-URL:https://www.papercall.io/cyberlab-con-26
-DESCRIPTION:CFP Opened Until: 11-April-2026\nCFP Link: https://www.papercal
- l.io/cyberlab-con-26\nEvent: https://www.cyberspeaklabs.com/cyberlab-con-26
-END:VEVENT
-BEGIN:VEVENT
-UID:Beer.JS Summit 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260411
-LOCATION:Sofia (Bulgaria)
-SUMMARY:Beer.JS Summit 2026
-URL:https://sessionize.com/beer-js-summit-2026
-DESCRIPTION:CFP Opened Until: 11-April-2026\nCFP Link: https://sessionize.c
- om/beer-js-summit-2026\nEvent: https://beerjssummit2025.eventbrite.nl
-END:VEVENT
-BEGIN:VEVENT
-UID:SREday Austin 2026 Q2@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260412
-LOCATION:Austin, TX (USA)
-SUMMARY:SREday Austin 2026 Q2
-URL:https://www.papercall.io/sreday-2026-austin-q2
-DESCRIPTION:CFP Opened Until: 12-April-2026\nCFP Link: https://www.papercal
- l.io/sreday-2026-austin-q2\nEvent: https://sreday.com/2026-austin-q2/
-END:VEVENT
-BEGIN:VEVENT
-UID:ElixirConf® US 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260412
-LOCATION:Chicago, IL (USA)
-SUMMARY:ElixirConf® US 2026
-URL:https://sessionize.com/elixirconf-us-2026
-DESCRIPTION:CFP Opened Until: 12-April-2026\nCFP Link: https://sessionize.c
- om/elixirconf-us-2026\nEvent: https://www.elixirconf.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:Goatmire Elixir 2026@dca-2026
-DTSTAMP:20260324T132935
-DTSTART:20260412
-LOCATION:Varberg (Sweden)
-SUMMARY:Goatmire Elixir 2026
-URL:https://sessionize.com/goatmire-elixir-2026
-DESCRIPTION:CFP Opened Until: 12-April-2026\nCFP Link: https://sessionize.c
- om/goatmire-elixir-2026\nEvent: https://2026.goatmire.com
-END:VEVENT
-BEGIN:VEVENT
 UID:Apidays Singapore@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260413
 LOCATION:Singapore (Singapore)
 SUMMARY:Apidays Singapore
@@ -1173,7 +13,7 @@ DESCRIPTION:CFP Opened Until: 13-April-2026\nCFP Link: https://apidays.type
 END:VEVENT
 BEGIN:VEVENT
 UID:The Diana Initiative 2026 (Online Event)@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260413
 LOCATION:Online
 SUMMARY:The Diana Initiative 2026 (Online Event)
@@ -1183,7 +23,7 @@ DESCRIPTION:CFP Opened Until: 13-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Pixel Pioneers@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260413
 LOCATION:Bristol (UK)
 SUMMARY:Pixel Pioneers
@@ -1192,8 +32,18 @@ DESCRIPTION:CFP Opened Until: 13-April-2026\nCFP Link: https://pixelpioneer
  s.co/call-for-speakers\nEvent: https://pixelpioneers.co/events/bristol-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:JAX London 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260413
+LOCATION:London (UK)
+SUMMARY:JAX London 2026
+URL:https://jaxlondon.com/call-for-papers/
+DESCRIPTION:CFP Opened Until: 13-April-2026\nCFP Link: https://jaxlondon.co
+ m/call-for-papers/\nEvent: https://jaxlondon.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:GoLab 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260413
 LOCATION:Bologna (Italy)
 SUMMARY:GoLab 2026
@@ -1203,7 +53,7 @@ DESCRIPTION:CFP Opened Until: 13-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:RustLab 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260413
 LOCATION:Bologna (Italy)
 SUMMARY:RustLab 2026
@@ -1213,7 +63,7 @@ DESCRIPTION:CFP Opened Until: 13-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Green IO Singapore@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260414
 LOCATION:Singapore (Singapore)
 SUMMARY:Green IO Singapore
@@ -1226,7 +76,7 @@ DESCRIPTION:CFP Opened Until: 14-April-2026\nCFP Link: https://apidays.type
 END:VEVENT
 BEGIN:VEVENT
 UID:AgentCon Rome@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260414
 LOCATION:Rome (Italy)
 SUMMARY:AgentCon Rome
@@ -1236,7 +86,7 @@ DESCRIPTION:CFP Opened Until: 14-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:heise devSec@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260414
 LOCATION:Marburg (Germany)
 SUMMARY:heise devSec
@@ -1245,8 +95,18 @@ DESCRIPTION:CFP Opened Until: 14-April-2026\nCFP Link: https://heise-devsec
  .de/code_of_conduct.php\nEvent: https://heise-devsec.de/cfp.php
 END:VEVENT
 BEGIN:VEVENT
+UID:Global Azure Angola 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260415
+LOCATION:Online
+SUMMARY:Global Azure Angola 2026
+URL:https://sessionize.com/global-azure-angola-2026
+DESCRIPTION:CFP Opened Until: 15-April-2026\nCFP Link: https://sessionize.c
+ om/global-azure-angola-2026\nEvent: https://www.globalazure.ao/
+END:VEVENT
+BEGIN:VEVENT
 UID:AWS Community Day Midwest 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260415
 LOCATION:Indianapolis (USA)
 SUMMARY:AWS Community Day Midwest 2026
@@ -1257,7 +117,7 @@ DESCRIPTION:CFP Opened Until: 15-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:BSides Porto - 2026 - 2nd@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260415
 LOCATION:Porto (Portugal)
 SUMMARY:BSides Porto - 2026 - 2nd
@@ -1267,7 +127,7 @@ DESCRIPTION:CFP Opened Until: 15-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Ng Conf Perú 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260415
 LOCATION:Lima (Peru)
 SUMMARY:Ng Conf Perú 2026
@@ -1277,7 +137,7 @@ DESCRIPTION:CFP Opened Until: 15-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Targeting Quality 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260415
 LOCATION:Cambridge, ON (Canada)
 SUMMARY:Targeting Quality 2026
@@ -1287,7 +147,7 @@ DESCRIPTION:CFP Opened Until: 15-April-2026\nCFP Link: https://www.papercal
 END:VEVENT
 BEGIN:VEVENT
 UID:data2day@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260415
 LOCATION:Köln (Germany)
 SUMMARY:data2day
@@ -1296,8 +156,38 @@ DESCRIPTION:CFP Opened Until: 15-April-2026\nCFP Link: https://www.data2day
  .de/cfp.php\nEvent: https://www.data2day.de
 END:VEVENT
 BEGIN:VEVENT
+UID:SUGMSP May 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260416
+LOCATION:Minnesota (USA)
+SUMMARY:SUGMSP May 2026
+URL:https://sessionize.com/sugmsp
+DESCRIPTION:CFP Opened Until: 16-April-2026\nCFP Link: https://sessionize.c
+ om/sugmsp\nEvent: https://www.meetup.com/sitecoreuser/
+END:VEVENT
+BEGIN:VEVENT
+UID:Flisol UTP 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260417
+LOCATION:Lima (Peru)
+SUMMARY:Flisol UTP 2026
+URL:https://sessionize.com/flisol-utp-2026
+DESCRIPTION:CFP Opened Until: 17-April-2026\nCFP Link: https://sessionize.c
+ om/flisol-utp-2026\nEvent: https://flisolutp.tech
+END:VEVENT
+BEGIN:VEVENT
+UID:Unlocked Seattle@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260417
+LOCATION:Seattle, WA (USA)
+SUMMARY:Unlocked Seattle
+URL:https://www.unlockedconf.io/call-for-speakers
+DESCRIPTION:CFP Opened Until: 17-April-2026\nCFP Link: https://www.unlocked
+ conf.io/call-for-speakers\nEvent: https://unlockedconf.io
+END:VEVENT
+BEGIN:VEVENT
 UID:AI Security Summit - London@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260417
 LOCATION:London (UK)
 SUMMARY:AI Security Summit - London
@@ -1307,7 +197,7 @@ DESCRIPTION:CFP Opened Until: 17-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:G-Summit 19. Mai 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260417
 LOCATION:Online
 SUMMARY:G-Summit 19. Mai 2026
@@ -1317,7 +207,7 @@ DESCRIPTION:CFP Opened Until: 17-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:BSidesPGH 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260417
 LOCATION:Pittsburgh, PA (USA)
 SUMMARY:BSidesPGH 2026
@@ -1327,7 +217,7 @@ DESCRIPTION:CFP Opened Until: 17-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:NG Kenya 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260417
 LOCATION:Nairobi (Kenya)
 SUMMARY:NG Kenya 2026
@@ -1337,7 +227,7 @@ DESCRIPTION:CFP Opened Until: 17-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Sooner Safer Happier LIVE 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260417
 LOCATION:London (UK)
 SUMMARY:Sooner Safer Happier LIVE 2026
@@ -1346,8 +236,19 @@ DESCRIPTION:CFP Opened Until: 17-April-2026\nCFP Link: https://sessionize.c
  om/ssh-live-2026\nEvent: https://www.soonersaferhappier.com/heretogether
 END:VEVENT
 BEGIN:VEVENT
+UID:2026 GOVIT Leadership Summit & Symposium@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260417
+LOCATION:Bloomington, MN (USA)
+SUMMARY:2026 GOVIT Leadership Summit & Symposium
+URL:https://sessionize.com/2026-govit-leadership-summit-symposium
+DESCRIPTION:CFP Opened Until: 17-April-2026\nCFP Link: https://sessionize.c
+ om/2026-govit-leadership-summit-symposium\nEvent: https://fusionlp.org/govi
+ t-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:AgentCon Nairobi@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260418
 LOCATION:Nairobi (Kenya)
 SUMMARY:AgentCon Nairobi
@@ -1358,7 +259,7 @@ DESCRIPTION:CFP Opened Until: 18-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:aMP Day Strasbourg 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260418
 LOCATION:Strasbourg (France)
 SUMMARY:aMP Day Strasbourg 2026
@@ -1369,7 +270,7 @@ DESCRIPTION:CFP Opened Until: 18-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:JConf Dominicana 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260418
 LOCATION:Santiago (Dominican Republic)
 SUMMARY:JConf Dominicana 2026
@@ -1378,8 +279,19 @@ DESCRIPTION:CFP Opened Until: 18-April-2026\nCFP Link: https://cfp.jconfdom
  inicana.org/jconfdominicana-2026/cfp\nEvent: https://jconfdominicana.org
 END:VEVENT
 BEGIN:VEVENT
+UID:Fork it! - Rouen@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260419
+LOCATION:Rouen (France)
+SUMMARY:Fork it! - Rouen
+URL:https://conference-hall.io/fork-it-community-france-rouen-2026
+DESCRIPTION:CFP Opened Until: 19-April-2026\nCFP Link: https://conference-h
+ all.io/fork-it-community-france-rouen-2026\nEvent: https://www.forkit.commu
+ nity/events/2026-france-rouen
+END:VEVENT
+BEGIN:VEVENT
 UID:MICES 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260419
 LOCATION:Berlin (Germany)
 SUMMARY:MICES 2026
@@ -1389,7 +301,7 @@ DESCRIPTION:CFP Opened Until: 19-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:NDC Oslo@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260419
 LOCATION:Oslo (Norway)
 SUMMARY:NDC Oslo
@@ -1399,7 +311,7 @@ DESCRIPTION:CFP Opened Until: 19-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Open Conf 2026 - SPEECHES and WORKSHOPS@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260419
 LOCATION:Athens (Greece)
 SUMMARY:Open Conf 2026 - SPEECHES and WORKSHOPS
@@ -1408,8 +320,20 @@ DESCRIPTION:CFP Opened Until: 19-April-2026\nCFP Link: https://sessionize.c
  om/open-conf-2026\nEvent: https://open-conf.gr/
 END:VEVENT
 BEGIN:VEVENT
+UID:Build With AI - LAN PARTY en USFQ@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260420
+LOCATION:Cumbaya (Ecuador)
+SUMMARY:Build With AI - LAN PARTY en USFQ
+URL:https://sessionize.com/bwai-speaker-application
+DESCRIPTION:CFP Opened Until: 20-April-2026\nCFP Link: https://sessionize.c
+ om/bwai-speaker-application\nEvent: https://gdg.community.dev/events/detail
+ s/google-gdg-quito-presents-build-with-ai-lan-party-en-usfq/cohost-gdg-quit
+ o/
+END:VEVENT
+BEGIN:VEVENT
 UID:Conf42 Golang 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260420
 LOCATION:Online
 SUMMARY:Conf42 Golang 2026
@@ -1419,7 +343,7 @@ DESCRIPTION:CFP Opened Until: 20-April-2026\nCFP Link: https://www.papercal
 END:VEVENT
 BEGIN:VEVENT
 UID:LLMday London 2026 Q2@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260420
 LOCATION:London (UK)
 SUMMARY:LLMday London 2026 Q2
@@ -1429,7 +353,7 @@ DESCRIPTION:CFP Opened Until: 20-April-2026\nCFP Link: https://www.papercal
 END:VEVENT
 BEGIN:VEVENT
 UID:CollabDays Madrid 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260420
 LOCATION:Pozuelo de Alarcón (Spain)
 SUMMARY:CollabDays Madrid 2026
@@ -1439,7 +363,7 @@ DESCRIPTION:CFP Opened Until: 20-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:PyCon Camerooon@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260420
 LOCATION:Yaoundé (Cameroon)
 SUMMARY:PyCon Camerooon
@@ -1449,7 +373,7 @@ DESCRIPTION:CFP Opened Until: 20-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:SREday Munich 2026 Q2@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260421
 LOCATION:Munich (Germany)
 SUMMARY:SREday Munich 2026 Q2
@@ -1459,7 +383,7 @@ DESCRIPTION:CFP Opened Until: 21-April-2026\nCFP Link: https://www.papercal
 END:VEVENT
 BEGIN:VEVENT
 UID:Community Over Code Asia 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260421
 LOCATION:Beijing (China)
 SUMMARY:Community Over Code Asia 2026
@@ -1470,7 +394,7 @@ DESCRIPTION:CFP Opened Until: 21-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:CLC@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260421
 LOCATION:Mannheim (Germany)
 SUMMARY:CLC
@@ -1479,8 +403,30 @@ DESCRIPTION:CFP Opened Until: 21-April-2026\nCFP Link: https://clc-conferen
  ce.eu/cfp_en.php\nEvent: https://clc-conference.eu/index_en.php
 END:VEVENT
 BEGIN:VEVENT
+UID:Background Agents Virtual Summit@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260422
+LOCATION:Online
+SUMMARY:Background Agents Virtual Summit
+URL:https://sessionize.com/background-agents-virtual-summit-2026
+DESCRIPTION:CFP Opened Until: 22-April-2026\nCFP Link: https://sessionize.c
+ om/background-agents-virtual-summit-2026\nEvent: https://background-agents.
+ com
+END:VEVENT
+BEGIN:VEVENT
+UID:AI Mobile Hackathon AI Expert Session@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260424
+LOCATION:Online
+SUMMARY:AI Mobile Hackathon AI Expert Session
+URL:https://sessionize.com/ai-mobile-hackathon-ai-expert-session
+DESCRIPTION:CFP Opened Until: 24-April-2026\nCFP Link: https://sessionize.c
+ om/ai-mobile-hackathon-ai-expert-session\nEvent: https://aimobilehackathon.
+ com/
+END:VEVENT
+BEGIN:VEVENT
 UID:OWASP AppSec Days Portugal 2026 - CFP@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260425
 LOCATION:Porto (Portugal)
 SUMMARY:OWASP AppSec Days Portugal 2026 - CFP
@@ -1489,8 +435,28 @@ DESCRIPTION:CFP Opened Until: 25-April-2026\nCFP Link: https://sessionize.c
  om/owasp-appsecportugalcfp-2026\nEvent: https://appsecdays.pt
 END:VEVENT
 BEGIN:VEVENT
+UID:Namakaný deň 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260426
+LOCATION:Košice (Slovakia)
+SUMMARY:Namakaný deň 2026
+URL:https://sessionize.com/namakany-den-2026
+DESCRIPTION:CFP Opened Until: 26-April-2026\nCFP Link: https://sessionize.c
+ om/namakany-den-2026\nEvent: https://namakanyden.sk/2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:MWCP 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260426
+LOCATION:Paris (France)
+SUMMARY:MWCP 2026
+URL:https://sessionize.com/mwcp-2026
+DESCRIPTION:CFP Opened Until: 26-April-2026\nCFP Link: https://sessionize.c
+ om/mwcp-2026\nEvent: https://ampcommunity.online/mwcp-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:BED-Con 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260426
 LOCATION:Berlin (Germany)
 SUMMARY:BED-Con 2026
@@ -1500,7 +466,7 @@ DESCRIPTION:CFP Opened Until: 26-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:UtahJS Conf 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260427
 LOCATION:Sandy, UT (USA)
 SUMMARY:UtahJS Conf 2026
@@ -1510,7 +476,7 @@ DESCRIPTION:CFP Opened Until: 27-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:2026 ACSA Leadership Summit@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260427
 LOCATION:Chula Vista, CA (USA)
 SUMMARY:2026 ACSA Leadership Summit
@@ -1519,8 +485,38 @@ DESCRIPTION:CFP Opened Until: 27-April-2026\nCFP Link: https://sessionize.c
  om/2026-acsa-leadership-summit\nEvent: https://bit.ly/26LeadershipSummit
 END:VEVENT
 BEGIN:VEVENT
+UID:dotAI@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260428
+LOCATION:Paris (France)
+SUMMARY:dotAI
+URL:https://www.dotai.io/speak
+DESCRIPTION:CFP Opened Until: 28-April-2026\nCFP Link: https://www.dotai.io
+ /speak\nEvent: https://www.dotai.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:dotJS@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260428
+LOCATION:Paris (France)
+SUMMARY:dotJS
+URL:https://www.dotjs.io/speak
+DESCRIPTION:CFP Opened Until: 28-April-2026\nCFP Link: https://www.dotjs.io
+ /speak\nEvent: https://www.dotjs.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:TIES Day #05@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260430
+LOCATION:Velha (Brazil)
+SUMMARY:TIES Day #05
+URL:https://sessionize.com/ties-day-05
+DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
+ om/ties-day-05\nEvent: https://calendario-ties.bolt.host/
+END:VEVENT
+BEGIN:VEVENT
 UID:AI Accelerator Lab: Build. Test. Deploy. Today.@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Fort Lauderdale, FL (USA)
 SUMMARY:AI Accelerator Lab: Build. Test. Deploy. Today.
@@ -1530,7 +526,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Atlanta Cloud+AI Conference 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Atlanta, GA (USA)
 SUMMARY:Atlanta Cloud+AI Conference 2026
@@ -1539,8 +535,22 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
  om/atlanta-cloud-ai-conference-2026\nEvent: https://atlcloudconf.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:Cloud Native & Open Source AI Conference@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260430
+LOCATION:London (UK)
+SUMMARY:Cloud Native & Open Source AI Conference
+URL:https://forms.office.com/pages/responsepage.aspx?id=dBAWMtMnI0G9ECh7ubu
+ KYygq424_qHtJkLVCdEmbNpNUQkdCTFVZSTAzV09ESDhDRUtJNDZGVERONy4u&route=shortur
+ l
+DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://forms.office
+ .com/pages/responsepage.aspx?id=dBAWMtMnI0G9ECh7ubuKYygq424_qHtJkLVCdEmbNpN
+ UQkdCTFVZSTAzV09ESDhDRUtJNDZGVERONy4u&route=shorturl\nEvent: https://www.co
+ mmunitystack.io/conferences/cloud-native-london
+END:VEVENT
+BEGIN:VEVENT
 UID:BSidesTLV 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Tel Aviv (Israel)
 SUMMARY:BSidesTLV 2026
@@ -1550,7 +560,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Asynconf@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Paris (France)
 SUMMARY:Asynconf
@@ -1560,7 +570,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://cfp.asynconf
 END:VEVENT
 BEGIN:VEVENT
 UID:DATA Saturday Belo Horizonte 2026 (#1132)@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Horizonte (Brazil)
 SUMMARY:DATA Saturday Belo Horizonte 2026 (#1132)
@@ -1570,8 +580,38 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
  8-22-sqlsaturday1132/
 END:VEVENT
 BEGIN:VEVENT
+UID:CloudX 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260430
+LOCATION:California (USA)
+SUMMARY:CloudX 2026
+URL:https://sessionize.com/cloudx-2026
+DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
+ om/cloudx-2026\nEvent: https://cloudxconf.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:AI TechWorld 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260430
+LOCATION:California (USA)
+SUMMARY:AI TechWorld 2026
+URL:https://sessionize.com/ai-techworld-2026
+DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
+ om/ai-techworld-2026\nEvent: https://aitechworld.co/
+END:VEVENT
+BEGIN:VEVENT
+UID:API World 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260430
+LOCATION:California (USA)
+SUMMARY:API World 2026
+URL:https://sessionize.com/api-world-2026
+DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
+ om/api-world-2026\nEvent: https://apiworld.co/
+END:VEVENT
+BEGIN:VEVENT
 UID:DevOpsDays Graz 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Graz (Austria)
 SUMMARY:DevOpsDays Graz 2026
@@ -1580,8 +620,18 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://pretalx.com/
  devopsdays-graz-2026/cfp\nEvent: https://www.devopsdays.at/
 END:VEVENT
 BEGIN:VEVENT
+UID:Data Saturday Gothenburg@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260430
+LOCATION:Göteborg (Sweden)
+SUMMARY:Data Saturday Gothenburg
+URL:https://sessionize.com/data-saturday-gothenburg-2026
+DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
+ om/data-saturday-gothenburg-2026\nEvent: https://datasaturday.se/
+END:VEVENT
+BEGIN:VEVENT
 UID:Power BI Next Step@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Odense (Denmark)
 SUMMARY:Power BI Next Step
@@ -1591,7 +641,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:GoforIT: Kunstig intelligens i offentlig sektor 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Oslo (Norway)
 SUMMARY:GoforIT: Kunstig intelligens i offentlig sektor 2026
@@ -1601,8 +651,19 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
  t.no/nettverk/generativ-ai-i-offentlig-sektor/
 END:VEVENT
 BEGIN:VEVENT
+UID:International Testers Week by Cypress Cameroon@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260430
+LOCATION:Douala (Cameroon)
+SUMMARY:International Testers Week by Cypress Cameroon
+URL:https://sessionize.com/international-testers-week-by-cypress-cameroon
+DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
+ om/international-testers-week-by-cypress-cameroon\nEvent: https://cypressca
+ meroon.js.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:Escape 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Johannesburg (South Africa)
 SUMMARY:Escape 2026
@@ -1612,7 +673,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:2026 ISPE Nordic-Baltic Validation Summit@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Riga (Latvia)
 SUMMARY:2026 ISPE Nordic-Baltic Validation Summit
@@ -1623,7 +684,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Swiss Cloud Native Day 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Bern (Switzerland)
 SUMMARY:Swiss Cloud Native Day 2026
@@ -1633,7 +694,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Nordic Summit 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Billund (Denmark)
 SUMMARY:Nordic Summit 2026
@@ -1642,8 +703,18 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
  om/nordic-summit-2026\nEvent: https://nordicsummit.info/
 END:VEVENT
 BEGIN:VEVENT
+UID:BruCON 0x12@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260430
+LOCATION:Mechelen (Belgium)
+SUMMARY:BruCON 0x12
+URL:https://sessionize.com/brucon-0x12
+DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
+ om/brucon-0x12\nEvent: https://www.brucon.org
+END:VEVENT
+BEGIN:VEVENT
 UID:bit summit 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Hamburg (Germany)
 SUMMARY:bit summit 2026
@@ -1653,7 +724,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Cloud Native Days Austria@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Vienna (Austria)
 SUMMARY:Cloud Native Days Austria
@@ -1663,7 +734,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:WAX 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Marseille (France)
 SUMMARY:WAX 2026
@@ -1674,7 +745,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://conference-h
 END:VEVENT
 BEGIN:VEVENT
 UID:Scottish Summit 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Edinburgh (Scotland)
 SUMMARY:Scottish Summit 2026
@@ -1684,7 +755,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Experts Live Saudi 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Riyadh (Saudi Arabia)
 SUMMARY:Experts Live Saudi 2026
@@ -1694,7 +765,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Frontmania 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Utrecht (Netherlands)
 SUMMARY:Frontmania 2026
@@ -1704,7 +775,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Experts Live Sweden 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Stockholm (Sweden)
 SUMMARY:Experts Live Sweden 2026
@@ -1714,7 +785,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:BaselOne 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Basel (Switzerland)
 SUMMARY:BaselOne 2026
@@ -1724,7 +795,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Tech Fuse Des Moines 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Des Moines, IA (USA)
 SUMMARY:Tech Fuse Des Moines 2026
@@ -1734,7 +805,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:AI Rising 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Columbus, OH (USA)
 SUMMARY:AI Rising 2026
@@ -1744,7 +815,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:.NET DeveloperDays 2026 Warsaw@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Warsaw (Poland)
 SUMMARY:.NET DeveloperDays 2026 Warsaw
@@ -1754,7 +825,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
 END:VEVENT
 BEGIN:VEVENT
 UID:Techorama 2026 Netherlands@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Utrecht (Netherlands)
 SUMMARY:Techorama 2026 Netherlands
@@ -1763,8 +834,18 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://sessionize.c
  om/techorama-2026-netherlands\nEvent: https://www.techorama.nl
 END:VEVENT
 BEGIN:VEVENT
+UID:JSConf Mexico@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260430
+LOCATION:Guadalajara (Mexico)
+SUMMARY:JSConf Mexico
+URL:https://pretalx.com/jsconf-mx-2026/cfp
+DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://pretalx.com/
+ jsconf-mx-2026/cfp\nEvent: https://www.jsconf.mx/en
+END:VEVENT
+BEGIN:VEVENT
 UID:CMS Conf 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Gdynia (Poland)
 SUMMARY:CMS Conf 2026
@@ -1774,7 +855,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://cmsconf.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:DevFest Belgium@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Mons (Belgium)
 SUMMARY:DevFest Belgium
@@ -1784,7 +865,7 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://conference-h
 END:VEVENT
 BEGIN:VEVENT
 UID:IT-Tage@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260430
 LOCATION:Frankfurt (Germany)
 SUMMARY:IT-Tage
@@ -1793,8 +874,19 @@ DESCRIPTION:CFP Opened Until: 30-April-2026\nCFP Link: https://www.ittage.i
  nformatik-aktuell.de/index.html\nEvent: https://www.it-tage.org
 END:VEVENT
 BEGIN:VEVENT
+UID:Build with AI Medan 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260501
+LOCATION:Medan (Indonesia)
+SUMMARY:Build with AI Medan 2026
+URL:https://sessionize.com/build-with-ai-medan-2026
+DESCRIPTION:CFP Opened Until: 01-May-2026\nCFP Link: https://sessionize.com
+ /build-with-ai-medan-2026\nEvent: https://gdg.community.dev/events/details/
+ google-gdg-medan-presents-build-with-ai-medan-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:DevDays Europe@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260501
 LOCATION:Vilnius (Lithuania)
 SUMMARY:DevDays Europe
@@ -1804,7 +896,7 @@ DESCRIPTION:CFP Opened Until: 01-May-2026\nCFP Link: https://airtable.com/a
 END:VEVENT
 BEGIN:VEVENT
 UID:AgentCon - Utrecht@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260501
 LOCATION:Utrecht (Netherlands)
 SUMMARY:AgentCon - Utrecht
@@ -1814,7 +906,7 @@ DESCRIPTION:CFP Opened Until: 01-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:SREday NYC 2026 Q2@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260501
 LOCATION:New York, NY (USA)
 SUMMARY:SREday NYC 2026 Q2
@@ -1824,7 +916,7 @@ DESCRIPTION:CFP Opened Until: 01-May-2026\nCFP Link: https://www.papercall.
 END:VEVENT
 BEGIN:VEVENT
 UID:Cajusec 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260501
 LOCATION:Aracaju (Brazil)
 SUMMARY:Cajusec 2026
@@ -1834,7 +926,7 @@ DESCRIPTION:CFP Opened Until: 01-May-2026\nCFP Link: https://www.papercall.
 END:VEVENT
 BEGIN:VEVENT
 UID:Day of Data Baton Rouge 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260501
 LOCATION:Baton Rouge, LA (USA)
 SUMMARY:Day of Data Baton Rouge 2026
@@ -1843,8 +935,40 @@ DESCRIPTION:CFP Opened Until: 01-May-2026\nCFP Link: https://sessionize.com
  /sqlsatbr26\nEvent: http://www.sqlsatbr.com
 END:VEVENT
 BEGIN:VEVENT
+UID:N00b Village Speaker Event!@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260501
+LOCATION:Nevada (USA)
+SUMMARY:N00b Village Speaker Event!
+URL:https://sessionize.com/n00b-village-speaking
+DESCRIPTION:CFP Opened Until: 01-May-2026\nCFP Link: https://sessionize.com
+ /n00b-village-speaking\nEvent: https://www.noobvillage.org
+END:VEVENT
+BEGIN:VEVENT
+UID:GitHub Universe 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260501
+LOCATION:San Francisco, CA (USA)
+SUMMARY:GitHub Universe 2026
+URL:https://reg.githubuniverse.com/flow/github/universe26/cfs/page/cfs-land
+ ing
+DESCRIPTION:CFP Opened Until: 01-May-2026\nCFP Link: https://reg.githubuniv
+ erse.com/flow/github/universe26/cfs/page/cfs-landing\nEvent: https://github
+ universe.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:SpiceWorld 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260501
+LOCATION:Austin, TX (USA)
+SUMMARY:SpiceWorld 2026
+URL:https://sessionize.com/spiceworld-2026
+DESCRIPTION:CFP Opened Until: 01-May-2026\nCFP Link: https://sessionize.com
+ /spiceworld-2026\nEvent: https://www.spiceworks.com/spiceworld/
+END:VEVENT
+BEGIN:VEVENT
 UID:C1B3RTR4CKS@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260503
 LOCATION:Madrid (Spain)
 SUMMARY:C1B3RTR4CKS
@@ -1854,7 +978,7 @@ DESCRIPTION:CFP Opened Until: 03-May-2026\nCFP Link: https://www.papercall.
 END:VEVENT
 BEGIN:VEVENT
 UID:Cyber Security for Critical Assets Canada@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260503
 LOCATION:Calgary (Canada)
 SUMMARY:Cyber Security for Critical Assets Canada
@@ -1864,7 +988,7 @@ DESCRIPTION:CFP Opened Until: 03-May-2026\nCFP Link: https://canada.cs4ca.c
 END:VEVENT
 BEGIN:VEVENT
 UID:London All Day D365PPUG - July 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260503
 LOCATION:London (UK)
 SUMMARY:London All Day D365PPUG - July 2026
@@ -1874,8 +998,18 @@ DESCRIPTION:CFP Opened Until: 03-May-2026\nCFP Link: https://sessionize.com
  events/310429760/
 END:VEVENT
 BEGIN:VEVENT
+UID:HITCON 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260503
+LOCATION:Taipei (Taiwan)
+SUMMARY:HITCON 2026
+URL:https://sessionize.com/hitcon-2026
+DESCRIPTION:CFP Opened Until: 03-May-2026\nCFP Link: https://sessionize.com
+ /hitcon-2026\nEvent: https://hitcon.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:EmberFest 2026 – Prague, Czechia@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260503
 LOCATION:Prague (Czechia)
 SUMMARY:EmberFest 2026 – Prague, Czechia
@@ -1885,7 +1019,7 @@ DESCRIPTION:CFP Opened Until: 03-May-2026\nCFP Link: https://www.papercall.
 END:VEVENT
 BEGIN:VEVENT
 UID:DesignUp Festival 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260503
 LOCATION:Bengaluru (India)
 SUMMARY:DesignUp Festival 2026
@@ -1895,7 +1029,7 @@ DESCRIPTION:CFP Opened Until: 03-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:TDC 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260503
 LOCATION:Trondheim (Norway)
 SUMMARY:TDC 2026
@@ -1905,7 +1039,7 @@ DESCRIPTION:CFP Opened Until: 03-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:HelloStavanger 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260503
 LOCATION:Stavanger (Norway)
 SUMMARY:HelloStavanger 2026
@@ -1915,7 +1049,7 @@ DESCRIPTION:CFP Opened Until: 03-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:Product Management Day 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260503
 LOCATION:Bologna (Italy)
 SUMMARY:Product Management Day 2026
@@ -1924,8 +1058,18 @@ DESCRIPTION:CFP Opened Until: 03-May-2026\nCFP Link: https://sessionize.com
  /product-management-day-2026\nEvent: https://www.productmanagementday.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:Budapest BI & Analytics Forum 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260503
+LOCATION:Budapest (Hungary)
+SUMMARY:Budapest BI & Analytics Forum 2026
+URL:https://sessionize.com/budapestbi26
+DESCRIPTION:CFP Opened Until: 03-May-2026\nCFP Link: https://sessionize.com
+ /budapestbi26\nEvent: https://budapestbi.hu
+END:VEVENT
+BEGIN:VEVENT
 UID:Conf42 Database DevOps 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260504
 LOCATION:Online
 SUMMARY:Conf42 Database DevOps 2026
@@ -1935,7 +1079,7 @@ DESCRIPTION:CFP Opened Until: 04-May-2026\nCFP Link: https://www.papercall.
 END:VEVENT
 BEGIN:VEVENT
 UID:Secure Our Streets Conference 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260504
 LOCATION:Online
 SUMMARY:Secure Our Streets Conference 2026
@@ -1944,8 +1088,19 @@ DESCRIPTION:CFP Opened Until: 04-May-2026\nCFP Link: https://sessionize.com
  /sos2026/\nEvent: https://sos.asrg.io
 END:VEVENT
 BEGIN:VEVENT
+UID:The AI Pivot Conference@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260504
+LOCATION:California (USA)
+SUMMARY:The AI Pivot Conference
+URL:https://sessionize.com/aipivotconference
+DESCRIPTION:CFP Opened Until: 04-May-2026\nCFP Link: https://sessionize.com
+ /aipivotconference\nEvent: https://theaipivot.ai/events/anaheim-2026/home.a
+ spx
+END:VEVENT
+BEGIN:VEVENT
 UID:Daten-WG 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260504
 LOCATION:Köln (Germany)
 SUMMARY:Daten-WG 2026
@@ -1956,7 +1111,7 @@ DESCRIPTION:CFP Opened Until: 04-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:S2N: Storage Server Network@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260504
 LOCATION:Berlin (Germany)
 SUMMARY:S2N: Storage Server Network
@@ -1966,7 +1121,7 @@ DESCRIPTION:CFP Opened Until: 04-May-2026\nCFP Link: https://s2n.heise.de/c
 END:VEVENT
 BEGIN:VEVENT
 UID:Java Forum Nord 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260505
 LOCATION:Hannover (Germany)
 SUMMARY:Java Forum Nord 2026
@@ -1976,7 +1131,7 @@ DESCRIPTION:CFP Opened Until: 05-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:OWASP AppSec Days France 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260507
 LOCATION:Paris (France)
 SUMMARY:OWASP AppSec Days France 2026
@@ -1985,8 +1140,18 @@ DESCRIPTION:CFP Opened Until: 07-May-2026\nCFP Link: https://sessionize.com
  /owasp-appsec-days-france-2026\nEvent: https://www.owaspappsecdays.fr/2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:Come To Code 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260507
+LOCATION:Pignola (Italy)
+SUMMARY:Come To Code 2026
+URL:https://sessionize.com/come-to-code-2026
+DESCRIPTION:CFP Opened Until: 07-May-2026\nCFP Link: https://sessionize.com
+ /come-to-code-2026\nEvent: https://www.cometocode.it
+END:VEVENT
+BEGIN:VEVENT
 UID:techcamp 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260508
 LOCATION:Hamburg (Germany)
 SUMMARY:techcamp 2026
@@ -1995,8 +1160,18 @@ DESCRIPTION:CFP Opened Until: 08-May-2026\nCFP Link: https://sessionize.com
  /techcamp-2026\nEvent: https://techcamp.hamburg
 END:VEVENT
 BEGIN:VEVENT
+UID:Tabya Conf 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260509
+LOCATION:Taggia (Italy)
+SUMMARY:Tabya Conf 2026
+URL:https://sessionize.com/tabya-conf-2026
+DESCRIPTION:CFP Opened Until: 09-May-2026\nCFP Link: https://sessionize.com
+ /tabya-conf-2026\nEvent: https://tabyaconf.dev
+END:VEVENT
+BEGIN:VEVENT
 UID:PDUG 2026 in Gdansk@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260510
 LOCATION:Gdansk (Poland)
 SUMMARY:PDUG 2026 in Gdansk
@@ -2006,7 +1181,7 @@ DESCRIPTION:CFP Opened Until: 10-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:AI Community Days (AICD) Montréal 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260510
 LOCATION:Montreal (Canada)
 SUMMARY:AI Community Days (AICD) Montréal 2026
@@ -2017,7 +1192,7 @@ DESCRIPTION:CFP Opened Until: 10-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:AI Community Days (AICD) Québec 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260510
 LOCATION:Québec (Canada)
 SUMMARY:AI Community Days (AICD) Québec 2026
@@ -2028,7 +1203,7 @@ DESCRIPTION:CFP Opened Until: 10-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:AgentCon - Saint Louis@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260510
 LOCATION:St. Louis, MO (USA)
 SUMMARY:AgentCon - Saint Louis
@@ -2038,8 +1213,28 @@ DESCRIPTION:CFP Opened Until: 10-May-2026\nCFP Link: https://sessionize.com
  is/events/agentcon-saint-louis/
 END:VEVENT
 BEGIN:VEVENT
+UID:-debug 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260511
+LOCATION:Zagreb (Croatia)
+SUMMARY:-debug 2026
+URL:https://sessionize.com/debug-2026
+DESCRIPTION:CFP Opened Until: 11-May-2026\nCFP Link: https://sessionize.com
+ /debug-2026\nEvent: https://www.debug.hr/
+END:VEVENT
+BEGIN:VEVENT
+UID:AgentCon - Miami@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260511
+LOCATION:Miami, FL (USA)
+SUMMARY:AgentCon - Miami
+URL:https://sessionize.com/agentcon-miami
+DESCRIPTION:CFP Opened Until: 11-May-2026\nCFP Link: https://sessionize.com
+ /agentcon-miami\nEvent: https://agentcon.city/miami
+END:VEVENT
+BEGIN:VEVENT
 UID:Apidays New York@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260512
 LOCATION:New York, NY (USA)
 SUMMARY:Apidays New York
@@ -2048,8 +1243,18 @@ DESCRIPTION:CFP Opened Until: 12-May-2026\nCFP Link: https://apidays.typefo
  rm.com/to/ILJeAaV8\nEvent: https://www.apidays.global/new-york
 END:VEVENT
 BEGIN:VEVENT
+UID:AgentCon - Rio de Janeiro@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260513
+LOCATION:Rio de Janeiro (Brazil)
+SUMMARY:AgentCon - Rio de Janeiro
+URL:https://sessionize.com/agentcon-rio-de-janeiro
+DESCRIPTION:CFP Opened Until: 13-May-2026\nCFP Link: https://sessionize.com
+ /agentcon-rio-de-janeiro\nEvent: https://agentcon.city/rio-de-janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:DevTalks Romania 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260515
 LOCATION:Bucharest (Romania)
 SUMMARY:DevTalks Romania 2026
@@ -2058,8 +1263,38 @@ DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://www.papercall.
  io/devtalksbucharest-2026\nEvent: https://www.devtalks.ro/
 END:VEVENT
 BEGIN:VEVENT
+UID:DevFest Vicenza 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260515
+LOCATION:Vicenza (Italy)
+SUMMARY:DevFest Vicenza 2026
+URL:https://sessionize.com/devfest-vicenza-2026
+DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://sessionize.com
+ /devfest-vicenza-2026\nEvent: https://devfestvicenza.it
+END:VEVENT
+BEGIN:VEVENT
+UID:EUC TechCon 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260515
+LOCATION:Utrecht (Netherlands)
+SUMMARY:EUC TechCon 2026
+URL:https://sessionize.com/euc-techcon-2026
+DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://sessionize.com
+ /euc-techcon-2026\nEvent: https://www.euctechcon.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:Denver Dev Day | Developer's Conference | June 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260515
+LOCATION:Denver, CO (USA)
+SUMMARY:Denver Dev Day | Developer's Conference | June 2026
+URL:https://sessionize.com/denver-dev-day-2026
+DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://sessionize.com
+ /denver-dev-day-2026\nEvent: http://denverdevday.com
+END:VEVENT
+BEGIN:VEVENT
 UID:M365 Community Days NYC@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260515
 LOCATION:New York, NY (USA)
 SUMMARY:M365 Community Days NYC
@@ -2069,8 +1304,19 @@ DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://sessionize.com
  7-31/m365-community-days-nyc
 END:VEVENT
 BEGIN:VEVENT
+UID:Montreal Community Days@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260515
+LOCATION:Montreal (Canada)
+SUMMARY:Montreal Community Days
+URL:https://sessionize.com/montreal-community-days
+DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://sessionize.com
+ /montreal-community-days\nEvent: https://www.communitydays.org/pending/2026
+ -08-21/montreal-community-days
+END:VEVENT
+BEGIN:VEVENT
 UID:2026 Secure Carolinas Conference@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260515
 LOCATION:Greenville, SC (USA)
 SUMMARY:2026 Secure Carolinas Conference
@@ -2080,8 +1326,18 @@ DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://sessionize.com
  overview/southcarolina/
 END:VEVENT
 BEGIN:VEVENT
+UID:Shift+Enter Summit 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260515
+LOCATION:Budapest (Hungary)
+SUMMARY:Shift+Enter Summit 2026
+URL:https://sessionize.com/shiftenter-summit-2026
+DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://sessionize.com
+ /shiftenter-summit-2026\nEvent: https://shiftenter.hu
+END:VEVENT
+BEGIN:VEVENT
 UID:Security BSides Albuquerque 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260515
 LOCATION:Albuquerque, NM (USA)
 SUMMARY:Security BSides Albuquerque 2026
@@ -2090,8 +1346,29 @@ DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://sessionize.com
  /security-bsides-albuquerque-2026\nEvent: https://www.bsidesabq.org
 END:VEVENT
 BEGIN:VEVENT
+UID:TechSummit Amsterdam@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260515
+LOCATION:Amsterdam (Netherlands)
+SUMMARY:TechSummit Amsterdam
+URL:https://pretalx.com/techsummit-2026/cfp
+DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://pretalx.com/te
+ chsummit-2026/cfp\nEvent: https://techsummit.io
+END:VEVENT
+BEGIN:VEVENT
+UID:WordPress Accessibility Day@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260515
+LOCATION:Online
+SUMMARY:WordPress Accessibility Day
+URL:https://www.youtube.com/channel/UCes9XCUZd51CAigbBEGlfNg/
+DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://www.youtube.co
+ m/channel/UCes9XCUZd51CAigbBEGlfNg/\nEvent: https://wpaccessibility.day/202
+ 6/
+END:VEVENT
+BEGIN:VEVENT
 UID:code.talks@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260515
 LOCATION:Hamburg (Germany)
 SUMMARY:code.talks
@@ -2100,8 +1377,38 @@ DESCRIPTION:CFP Opened Until: 15-May-2026\nCFP Link: https://cfp.codetalks.
  com\nEvent: https://codetalks.com
 END:VEVENT
 BEGIN:VEVENT
+UID:SQL Start! 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260516
+LOCATION:Ancona (Italy)
+SUMMARY:SQL Start! 2026
+URL:https://sessionize.com/sql-start-2026
+DESCRIPTION:CFP Opened Until: 16-May-2026\nCFP Link: https://sessionize.com
+ /sql-start-2026\nEvent: https://www.sqlstart.it
+END:VEVENT
+BEGIN:VEVENT
+UID:Extremadura Digital Day 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260516
+LOCATION:Cáceres (Spain)
+SUMMARY:Extremadura Digital Day 2026
+URL:https://www.papercall.io/extremadura-digital-day-2026
+DESCRIPTION:CFP Opened Until: 16-May-2026\nCFP Link: https://www.papercall.
+ io/extremadura-digital-day-2026\nEvent: https://extremaduradigitalday.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Michigan Technology Conference 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260516
+LOCATION:Rochester, MI (USA)
+SUMMARY:Michigan Technology Conference 2026
+URL:https://sessionize.com/mitechcon-2026
+DESCRIPTION:CFP Opened Until: 16-May-2026\nCFP Link: https://sessionize.com
+ /mitechcon-2026\nEvent: https://www.mitechcon.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:TechEx North America@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260517
 LOCATION:San Jose, CA (USA)
 SUMMARY:TechEx North America
@@ -2111,7 +1418,7 @@ DESCRIPTION:CFP Opened Until: 17-May-2026\nCFP Link: https://techexevent.co
 END:VEVENT
 BEGIN:VEVENT
 UID:DevOpsDays Rio de Janeiro 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260517
 LOCATION:Rio de Janeiro (Brazil)
 SUMMARY:DevOpsDays Rio de Janeiro 2026
@@ -2121,8 +1428,18 @@ DESCRIPTION:CFP Opened Until: 17-May-2026\nCFP Link: https://www.papercall.
  iro/welcome/
 END:VEVENT
 BEGIN:VEVENT
+UID:Azure Day Roma 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260517
+LOCATION:Rome (Italy)
+SUMMARY:Azure Day Roma 2026
+URL:https://sessionize.com/azure-day-roma-2026
+DESCRIPTION:CFP Opened Until: 17-May-2026\nCFP Link: https://sessionize.com
+ /azure-day-roma-2026\nEvent: http://www.azureday.it
+END:VEVENT
+BEGIN:VEVENT
 UID:GDevCon#7@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260517
 LOCATION:Brussels (Belgium)
 SUMMARY:GDevCon#7
@@ -2132,7 +1449,7 @@ DESCRIPTION:CFP Opened Until: 17-May-2026\nCFP Link: https://www.papercall.
 END:VEVENT
 BEGIN:VEVENT
 UID:Conf42 Large Language Models (LLMs) 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260518
 LOCATION:Online
 SUMMARY:Conf42 Large Language Models (LLMs) 2026
@@ -2143,7 +1460,7 @@ DESCRIPTION:CFP Opened Until: 18-May-2026\nCFP Link: https://www.papercall.
 END:VEVENT
 BEGIN:VEVENT
 UID:KCD Lima Perú 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260518
 LOCATION:Lima (Peru)
 SUMMARY:KCD Lima Perú 2026
@@ -2153,7 +1470,7 @@ DESCRIPTION:CFP Opened Until: 18-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:DynamicsCon Regional: Ohio Valley 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260518
 LOCATION:Columbus, OH (USA)
 SUMMARY:DynamicsCon Regional: Ohio Valley 2026
@@ -2163,8 +1480,38 @@ DESCRIPTION:CFP Opened Until: 18-May-2026\nCFP Link: https://sessionize.com
  189370740?aff=oddtdtcreator
 END:VEVENT
 BEGIN:VEVENT
+UID:Volcamp@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260518
+LOCATION:Clermont-Ferrand (France)
+SUMMARY:Volcamp
+URL:https://conference-hall.io/volcamp-2026
+DESCRIPTION:CFP Opened Until: 18-May-2026\nCFP Link: https://conference-hal
+ l.io/volcamp-2026\nEvent: https://www.volcamp.io
+END:VEVENT
+BEGIN:VEVENT
+UID:KraKon 2026. - Animated@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260520
+LOCATION:Krapina (Croatia)
+SUMMARY:KraKon 2026. - Animated
+URL:https://sessionize.com/krakon-2026
+DESCRIPTION:CFP Opened Until: 20-May-2026\nCFP Link: https://sessionize.com
+ /krakon-2026\nEvent: https://www.krapinjon.hr/krakon
+END:VEVENT
+BEGIN:VEVENT
+UID:AgentCon - Bengaluru@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260520
+LOCATION:Bengaluru (India)
+SUMMARY:AgentCon - Bengaluru
+URL:https://sessionize.com/agentcon-bengaluru
+DESCRIPTION:CFP Opened Until: 20-May-2026\nCFP Link: https://sessionize.com
+ /agentcon-bengaluru\nEvent: https://agentcon.city/bengaluru
+END:VEVENT
+BEGIN:VEVENT
 UID:Chicago Women in Technology Conference 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260520
 LOCATION:Chicago, IL (USA)
 SUMMARY:Chicago Women in Technology Conference 2026
@@ -2174,7 +1521,7 @@ DESCRIPTION:CFP Opened Until: 20-May-2026\nCFP Link: https://www.papercall.
 END:VEVENT
 BEGIN:VEVENT
 UID:dataMinds Connect 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260521
 LOCATION:Mechelen (Belgium)
 SUMMARY:dataMinds Connect 2026
@@ -2184,7 +1531,7 @@ DESCRIPTION:CFP Opened Until: 21-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:Infobip Shift Zadar@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260522
 LOCATION:Zadar (Croatia)
 SUMMARY:Infobip Shift Zadar
@@ -2193,8 +1540,101 @@ DESCRIPTION:CFP Opened Until: 22-May-2026\nCFP Link: https://sessionize.com
  /infobip-shift-2026\nEvent: https://shift.infobip.com
 END:VEVENT
 BEGIN:VEVENT
+UID:SecureChainCon 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260525
+LOCATION:Online
+SUMMARY:SecureChainCon 2026
+URL:https://sessionize.com/securechaincon-2026
+DESCRIPTION:CFP Opened Until: 25-May-2026\nCFP Link: https://sessionize.com
+ /securechaincon-2026\nEvent: https://ortelius.io/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSides Maribor 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260525
+LOCATION:Maribor (Slovenia)
+SUMMARY:BSides Maribor 2026
+URL:https://sessionize.com/bsides-maribor
+DESCRIPTION:CFP Opened Until: 25-May-2026\nCFP Link: https://sessionize.com
+ /bsides-maribor\nEvent: https://bsidesmaribor.si/
+END:VEVENT
+BEGIN:VEVENT
+UID:AgentCon - Orlando@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260526
+LOCATION:Orlando, FL (USA)
+SUMMARY:AgentCon - Orlando
+URL:https://sessionize.com/agentcon-orlando
+DESCRIPTION:CFP Opened Until: 26-May-2026\nCFP Link: https://sessionize.com
+ /agentcon-orlando\nEvent: https://agentcon.city/orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:AI Risk Summit 2026 - Ritz-Carlton, Half Moon Bay@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260529
+LOCATION:California (USA)
+SUMMARY:AI Risk Summit 2026 - Ritz-Carlton, Half Moon Bay
+URL:https://sessionize.com/ai-risk-summit-2026
+DESCRIPTION:CFP Opened Until: 29-May-2026\nCFP Link: https://sessionize.com
+ /ai-risk-summit-2026\nEvent: https://www.airisksummit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:AWS Community Day Bolivia 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260529
+LOCATION:Santa Cruz de la Sierra (Bolivia)
+SUMMARY:AWS Community Day Bolivia 2026
+URL:https://sessionize.com/aws-community-day-bolivia-2026
+DESCRIPTION:CFP Opened Until: 29-May-2026\nCFP Link: https://sessionize.com
+ /aws-community-day-bolivia-2026\nEvent: https://day.awscommunity.org.bo/
+END:VEVENT
+BEGIN:VEVENT
+UID:Grand Salon de la Data en AFrique(GSDA)@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260530
+LOCATION:Ouagadougou (Burkina Faso)
+SUMMARY:Grand Salon de la Data en AFrique(GSDA)
+URL:https://sessionize.com/grand-salon-de-la-data-en-afriquegsda
+DESCRIPTION:CFP Opened Until: 30-May-2026\nCFP Link: https://sessionize.com
+ /grand-salon-de-la-data-en-afriquegsda\nEvent: https://grandsalondata.afric
+ adataentry.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:SAP Inside Track Weinheim 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260530
+LOCATION:Weinheim (Germany)
+SUMMARY:SAP Inside Track Weinheim 2026
+URL:https://sessionize.com/sitwhm2026
+DESCRIPTION:CFP Opened Until: 30-May-2026\nCFP Link: https://sessionize.com
+ /sitwhm2026\nEvent: https://sitwhm.de
+END:VEVENT
+BEGIN:VEVENT
+UID:The ACS/IEEE 23rd International Conference on Computer Systems and Appl
+ ications@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260530
+LOCATION:Dubai (United Arab Emirates)
+SUMMARY:The ACS/IEEE 23rd International Conference on Computer Systems and 
+ Applications
+URL:https://aiccsa.net/AICCSA2026/calls.php
+DESCRIPTION:CFP Opened Until: 30-May-2026\nCFP Link: https://aiccsa.net/AIC
+ CSA2026/calls.php\nEvent: https://aiccsa.net/AICCSA2026
+END:VEVENT
+BEGIN:VEVENT
+UID:Isle of Wonders - Cres 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260531
+LOCATION:Cres (Croatia)
+SUMMARY:Isle of Wonders - Cres 2026
+URL:https://sessionize.com/isle-of-wonders-cres-2026
+DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
+ /isle-of-wonders-cres-2026\nEvent: https://isleofwonders.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:Association for Software Testing - CAST 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Cocoa Beach, FL (USA)
 SUMMARY:Association for Software Testing - CAST 2026
@@ -2205,7 +1645,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:Red Team Village at DEFCON 34@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Las Vegas, NV (USA)
 SUMMARY:Red Team Village at DEFCON 34
@@ -2214,8 +1654,18 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
  /rtv-at-dc34\nEvent: https://redteamvillage.io
 END:VEVENT
 BEGIN:VEVENT
+UID:AppSec Village - DEF CON 34@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260531
+LOCATION:Nevada (USA)
+SUMMARY:AppSec Village - DEF CON 34
+URL:https://sessionize.com/appsec-village-def-con-34
+DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
+ /appsec-village-def-con-34\nEvent: https://www.appsecvillage.com
+END:VEVENT
+BEGIN:VEVENT
 UID:PyCon Indonesia 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Jakarta (Indonesia)
 SUMMARY:PyCon Indonesia 2026
@@ -2225,7 +1675,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://www.papercall.
 END:VEVENT
 BEGIN:VEVENT
 UID:EightKB August 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Online
 SUMMARY:EightKB August 2026
@@ -2235,7 +1685,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:DevOps Midwest 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:St. Louis, MO (USA)
 SUMMARY:DevOps Midwest 2026
@@ -2244,8 +1694,18 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://www.papercall.
  io/devopsmidwest2026\nEvent: http://www.devopsmidwest.com
 END:VEVENT
 BEGIN:VEVENT
+UID:JUG Summer Camp 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260531
+LOCATION:La Rochelle (France)
+SUMMARY:JUG Summer Camp 2026
+URL:https://conference-hall.io/jug-summer-camp-2026
+DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://conference-hal
+ l.io/jug-summer-camp-2026\nEvent: https://www.jugsummercamp.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:cim lingen 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Lingen (Germany)
 SUMMARY:cim lingen 2026
@@ -2255,7 +1715,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:AI Industrial Summit 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Sofia (Bulgaria)
 SUMMARY:AI Industrial Summit 2026
@@ -2265,7 +1725,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:PlatformCon Paris@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Paris (France)
 SUMMARY:PlatformCon Paris
@@ -2275,7 +1735,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://conference-hal
 END:VEVENT
 BEGIN:VEVENT
 UID:BSides Edmonton 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Edmonton, AB (Canada)
 SUMMARY:BSides Edmonton 2026
@@ -2285,7 +1745,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:BSides Krakow 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Krakow (Poland)
 SUMMARY:BSides Krakow 2026
@@ -2295,7 +1755,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:DevOpsDays Istanbul 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Istanbul (Turkey)
 SUMMARY:DevOpsDays Istanbul 2026
@@ -2305,7 +1765,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://www.papercall.
 END:VEVENT
 BEGIN:VEVENT
 UID:Umbraco US Festival 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Chicago, IL (USA)
 SUMMARY:Umbraco US Festival 2026
@@ -2314,8 +1774,38 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
  /umbraco-us-festival-2026\nEvent: https://umbracofestival.us
 END:VEVENT
 BEGIN:VEVENT
+UID:Bizz Summit ES 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260531
+LOCATION:Madrid (Spain)
+SUMMARY:Bizz Summit ES 2026
+URL:https://sessionize.com/bizz-summit-es-2026
+DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
+ /bizz-summit-es-2026\nEvent: https://bizzsummit.es
+END:VEVENT
+BEGIN:VEVENT
+UID:DevFest Aranjuez 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260531
+LOCATION:Aranjuez (Spain)
+SUMMARY:DevFest Aranjuez 2026
+URL:https://sessionize.com/devfest-aranjuez-2026
+DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
+ /devfest-aranjuez-2026\nEvent: https://devfest2025.gdg-aranjuez.com
+END:VEVENT
+BEGIN:VEVENT
+UID:AWS Community Day Bulgaria 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260531
+LOCATION:Sofia (Bulgaria)
+SUMMARY:AWS Community Day Bulgaria 2026
+URL:https://sessionize.com/aws-community-day-bulgaria-2026
+DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
+ /aws-community-day-bulgaria-2026\nEvent: https://www.aws-community-day.bg/
+END:VEVENT
+BEGIN:VEVENT
 UID:Data Saturday Holland 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Utrecht (Netherlands)
 SUMMARY:Data Saturday Holland 2026
@@ -2325,7 +1815,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:JavaCro'26@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Rovinj (Croatia)
 SUMMARY:JavaCro'26
@@ -2335,7 +1825,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:HrOUG 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Rovinj (Croatia)
 SUMMARY:HrOUG 2026
@@ -2345,7 +1835,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:DevFest Hamburg 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Hamburg (Germany)
 SUMMARY:DevFest Hamburg 2026
@@ -2354,8 +1844,50 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
  /devfest-hamburg-2026\nEvent: https://hamburg.devfest.de/
 END:VEVENT
 BEGIN:VEVENT
+UID:Code BEAM Europe 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260531
+LOCATION:Haarlem (Netherlands)
+SUMMARY:Code BEAM Europe 2026
+URL:https://sessionize.com/code-beam-europe-2026
+DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
+ /code-beam-europe-2026\nEvent: https://codebeameurope.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:MQ Summit 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260531
+LOCATION:Haarlem (Netherlands)
+SUMMARY:MQ Summit 2026
+URL:https://sessionize.com/mq-summit-2026
+DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
+ /mq-summit-2026\nEvent: https://mqsummit.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Security BSides Querétaro 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260531
+LOCATION:Santiago de Querétaro (Mexico)
+SUMMARY:Security BSides Querétaro 2026
+URL:https://sessionize.com/bsidesqueretaro
+DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
+ /bsidesqueretaro\nEvent: https://bsidesqueretaro.org.mx/
+END:VEVENT
+BEGIN:VEVENT
+UID:KubeCon + CloudNativeCon NA 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260531
+LOCATION:Salt Lake City, UT (USA)
+SUMMARY:KubeCon + CloudNativeCon NA 2026
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america
+ /program/cfp/
+DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://events.linuxfo
+ undation.org/kubecon-cloudnativecon-north-america/program/cfp/\nEvent: http
+ s://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:CyberMarketingCon & CyberCEO Summit 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Austin, TX (USA)
 SUMMARY:CyberMarketingCon & CyberCEO Summit 2026
@@ -2365,7 +1897,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:DevFest Toulouse 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Toulouse (France)
 SUMMARY:DevFest Toulouse 2026
@@ -2375,7 +1907,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:Manage Agile 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260531
 LOCATION:Leipzig (Germany)
 SUMMARY:Manage Agile 2026
@@ -2385,7 +1917,7 @@ DESCRIPTION:CFP Opened Until: 31-May-2026\nCFP Link: https://sessionize.com
 END:VEVENT
 BEGIN:VEVENT
 UID:La Villa - Hacker Summer Camp 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260601
 LOCATION:Las Vegas, NV (USA)
 SUMMARY:La Villa - Hacker Summer Camp 2026
@@ -2395,7 +1927,7 @@ DESCRIPTION:CFP Opened Until: 01-June-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:DevPulse #6@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260601
 LOCATION:Zwolle (Netherlands)
 SUMMARY:DevPulse #6
@@ -2405,7 +1937,7 @@ DESCRIPTION:CFP Opened Until: 01-June-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:DevOpsDays Dallas 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260601
 LOCATION:Dallas, TX (USA)
 SUMMARY:DevOpsDays Dallas 2026
@@ -2415,7 +1947,7 @@ DESCRIPTION:CFP Opened Until: 01-June-2026\nCFP Link: https://www.papercall
 END:VEVENT
 BEGIN:VEVENT
 UID:ServerlessDays Milano 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260601
 LOCATION:Milan (Italy)
 SUMMARY:ServerlessDays Milano 2026
@@ -2425,7 +1957,7 @@ DESCRIPTION:CFP Opened Until: 01-June-2026\nCFP Link: https://www.papercall
 END:VEVENT
 BEGIN:VEVENT
 UID:Cybersecurity conference - CSC 26@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260601
 LOCATION:Krakow (Croatia)
 SUMMARY:Cybersecurity conference - CSC 26
@@ -2435,7 +1967,7 @@ DESCRIPTION:CFP Opened Until: 01-June-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:Data Saturdays Sofia 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260601
 LOCATION:Sofia (Bulgaria)
 SUMMARY:Data Saturdays Sofia 2026
@@ -2444,8 +1976,18 @@ DESCRIPTION:CFP Opened Until: 01-June-2026\nCFP Link: https://sessionize.co
  m/data-saturdays-sofia-2026\nEvent: https://datasaturday-2025.eventbrite.nl
 END:VEVENT
 BEGIN:VEVENT
+UID:Cloud Native Days Norway@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260601
+LOCATION:Bergen (Norway)
+SUMMARY:Cloud Native Days Norway
+URL:https://2026.cloudnativedays.no/cfp
+DESCRIPTION:CFP Opened Until: 01-June-2026\nCFP Link: https://2026.cloudnat
+ ivedays.no/cfp\nEvent: https://2026.cloudnativedays.no/
+END:VEVENT
+BEGIN:VEVENT
 UID:Heapcon 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260601
 LOCATION:Belgrade (Serbia)
 SUMMARY:Heapcon 2026
@@ -2455,7 +1997,7 @@ DESCRIPTION:CFP Opened Until: 01-June-2026\nCFP Link: https://forms.gle/QBM
 END:VEVENT
 BEGIN:VEVENT
 UID:AI for Developers@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260601
 LOCATION:Online
 SUMMARY:AI for Developers
@@ -2465,7 +2007,7 @@ DESCRIPTION:CFP Opened Until: 01-June-2026\nCFP Link: https://aiconference.
 END:VEVENT
 BEGIN:VEVENT
 UID:Azure Fest 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260605
 LOCATION:Nieuwegein (Netherlands)
 SUMMARY:Azure Fest 2026
@@ -2475,7 +2017,7 @@ DESCRIPTION:CFP Opened Until: 05-June-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:DevOpsDays Bogotá 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260605
 LOCATION:Bogotá (Colombia)
 SUMMARY:DevOpsDays Bogotá 2026
@@ -2485,7 +2027,7 @@ DESCRIPTION:CFP Opened Until: 05-June-2026\nCFP Link: https://www.papercall
 END:VEVENT
 BEGIN:VEVENT
 UID:giftED26@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260605
 LOCATION:Houston, TX (USA)
 SUMMARY:giftED26
@@ -2494,8 +2036,29 @@ DESCRIPTION:CFP Opened Until: 05-June-2026\nCFP Link: https://sessionize.co
  m/tagt-gifted26\nEvent: https://tagtconference.txgifted.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:The AI-Native Workplace Summit 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260606
+LOCATION:Online
+SUMMARY:The AI-Native Workplace Summit 2026
+URL:https://sessionize.com/ai-native-workplace-2026
+DESCRIPTION:CFP Opened Until: 06-June-2026\nCFP Link: https://sessionize.co
+ m/ai-native-workplace-2026\nEvent: https://ainativeworkplace.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:React Native Connection 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260607
+LOCATION:Paris (France)
+SUMMARY:React Native Connection 2026
+URL:https://conference-hall.io/react-native-connection-2026
+DESCRIPTION:CFP Opened Until: 07-June-2026\nCFP Link: https://conference-ha
+ ll.io/react-native-connection-2026\nEvent: https://reactnativeconnection.io
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:Unhacked 360 International Cybersecurity Conference@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260608
 LOCATION:Atlanta, GA (USA)
 SUMMARY:Unhacked 360 International Cybersecurity Conference
@@ -2505,7 +2068,7 @@ DESCRIPTION:CFP Opened Until: 08-June-2026\nCFP Link: https://momentera.org
 END:VEVENT
 BEGIN:VEVENT
 UID:DC State of the Stack 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260608
 LOCATION:Washington D.C. (USA)
 SUMMARY:DC State of the Stack 2026
@@ -2514,8 +2077,18 @@ DESCRIPTION:CFP Opened Until: 08-June-2026\nCFP Link: https://sessionize.co
  m/dc-stateofthestack-2026\nEvent: https://dcstateofthestack.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:OWASP LASCON 2026 - Training@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260608
+LOCATION:Austin, TX (USA)
+SUMMARY:OWASP LASCON 2026 - Training
+URL:https://sessionize.com/owasp-lascon-2026-training
+DESCRIPTION:CFP Opened Until: 08-June-2026\nCFP Link: https://sessionize.co
+ m/owasp-lascon-2026-training\nEvent: http://lascon.org
+END:VEVENT
+BEGIN:VEVENT
 UID:Workplace & Security Ninja User Group Switzerland 2603@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260612
 LOCATION:Zurich (Switzerland)
 SUMMARY:Workplace & Security Ninja User Group Switzerland 2603
@@ -2525,8 +2098,19 @@ DESCRIPTION:CFP Opened Until: 12-June-2026\nCFP Link: https://sessionize.co
  s/312794038/?eventOrigin=group_upcoming_events
 END:VEVENT
 BEGIN:VEVENT
+UID:SEI Summer Series 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260612
+LOCATION:Arlington, VA (USA)
+SUMMARY:SEI Summer Series 2026
+URL:https://sessionize.com/sei-summer-series-2026
+DESCRIPTION:CFP Opened Until: 12-June-2026\nCFP Link: https://sessionize.co
+ m/sei-summer-series-2026\nEvent: https://sei.cmu.edu/events/sei-summer-seri
+ es/
+END:VEVENT
+BEGIN:VEVENT
 UID:PyCon Togo 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260612
 LOCATION:Lomé (Togo)
 SUMMARY:PyCon Togo 2026
@@ -2535,8 +2119,28 @@ DESCRIPTION:CFP Opened Until: 12-June-2026\nCFP Link: https://pycontg.pytog
  o.org/\nEvent: https://pycontg.pytogo.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:Cloud Day 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260614
+LOCATION:Milan (Italy)
+SUMMARY:Cloud Day 2026
+URL:https://sessionize.com/cloud-day-2026
+DESCRIPTION:CFP Opened Until: 14-June-2026\nCFP Link: https://sessionize.co
+ m/cloud-day-2026\nEvent: https://www.cloudday.it
+END:VEVENT
+BEGIN:VEVENT
+UID:reactjsday 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260614
+LOCATION:Verona (Italy)
+SUMMARY:reactjsday 2026
+URL:https://sessionize.com/reactjsday-2026
+DESCRIPTION:CFP Opened Until: 14-June-2026\nCFP Link: https://sessionize.co
+ m/reactjsday-2026\nEvent: https://www.reactjsday.it
+END:VEVENT
+BEGIN:VEVENT
 UID:Cloud Native Denmark 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260614
 LOCATION:Copenhagen (Denmark)
 SUMMARY:Cloud Native Denmark 2026
@@ -2545,8 +2149,28 @@ DESCRIPTION:CFP Opened Until: 14-June-2026\nCFP Link: https://sessionize.co
  m/cloud-native-denmark-2026\nEvent: https://cloudnativedenmark.dk
 END:VEVENT
 BEGIN:VEVENT
+UID:DevFest Lyon 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260614
+LOCATION:Lyon (France)
+SUMMARY:DevFest Lyon 2026
+URL:https://conference-hall.io/devfest-lyon-2026
+DESCRIPTION:CFP Opened Until: 14-June-2026\nCFP Link: https://conference-ha
+ ll.io/devfest-lyon-2026\nEvent: https://devfest.gdglyon.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Recon Village @ DEFCON 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260615
+LOCATION:Las Vegas, NV (USA)
+SUMMARY:Recon Village @ DEFCON 2026
+URL:https://sessionize.com/recon-village
+DESCRIPTION:CFP Opened Until: 15-June-2026\nCFP Link: https://sessionize.co
+ m/recon-village\nEvent: https://reconvillage.org
+END:VEVENT
+BEGIN:VEVENT
 UID:Partner Vibe 2.0@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260615
 LOCATION:Provo, UT (USA)
 SUMMARY:Partner Vibe 2.0
@@ -2555,8 +2179,18 @@ DESCRIPTION:CFP Opened Until: 15-June-2026\nCFP Link: https://sessionize.co
  m/partner-vibe\nEvent: https://partnerin.io/vibe
 END:VEVENT
 BEGIN:VEVENT
+UID:DevFest Perros-Guirec 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260615
+LOCATION:Perros-Guirec (France)
+SUMMARY:DevFest Perros-Guirec 2026
+URL:https://conference-hall.io/devfest-perros-guirec-2026
+DESCRIPTION:CFP Opened Until: 15-June-2026\nCFP Link: https://conference-ha
+ ll.io/devfest-perros-guirec-2026\nEvent: https://devfest.codedarmor.fr/
+END:VEVENT
+BEGIN:VEVENT
 UID:FabFest 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260615
 LOCATION:Birmingham (UK)
 SUMMARY:FabFest 2026
@@ -2566,7 +2200,7 @@ DESCRIPTION:CFP Opened Until: 15-June-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:Dynamics Summit 08.-09. Dezember 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260615
 LOCATION:Online
 SUMMARY:Dynamics Summit 08.-09. Dezember 2026
@@ -2577,7 +2211,7 @@ DESCRIPTION:CFP Opened Until: 15-June-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:MCT Summit 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260618
 LOCATION:Riyadh (Saudi Arabia)
 SUMMARY:MCT Summit 2026
@@ -2586,8 +2220,18 @@ DESCRIPTION:CFP Opened Until: 18-June-2026\nCFP Link: https://sessionize.co
  m/mct-26\nEvent: https://mctsummit.org
 END:VEVENT
 BEGIN:VEVENT
+UID:BSidesCache 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260619
+LOCATION:Logan, UT (USA)
+SUMMARY:BSidesCache 2026
+URL:https://sessionize.com/bsidescache-2026
+DESCRIPTION:CFP Opened Until: 19-June-2026\nCFP Link: https://sessionize.co
+ m/bsidescache-2026\nEvent: https://www.bsidescache.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:West Slope Startup Week 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260620
 LOCATION:Durango, CO (USA)
 SUMMARY:West Slope Startup Week 2026
@@ -2596,8 +2240,50 @@ DESCRIPTION:CFP Opened Until: 20-June-2026\nCFP Link: https://sessionize.co
  m/west-slope-startup-week-2026\nEvent: https://westslopestartupweek.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:Agile en Seine & IA 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260623
+LOCATION:Paris (France)
+SUMMARY:Agile en Seine & IA 2026
+URL:https://sessionize.com/agile-en-seine-2026
+DESCRIPTION:CFP Opened Until: 23-June-2026\nCFP Link: https://sessionize.co
+ m/agile-en-seine-2026\nEvent: https://www.agileenseine.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026 ICS Cybersecurity Conference | Nashville@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260626
+LOCATION:Nashville, TN (USA)
+SUMMARY:2026 ICS Cybersecurity Conference | Nashville
+URL:https://sessionize.com/ics-cybersecurity-conference/
+DESCRIPTION:CFP Opened Until: 26-June-2026\nCFP Link: https://sessionize.co
+ m/ics-cybersecurity-conference/\nEvent: https://www.icscybersecurityconfere
+ nce.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Fyne Conf 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260629
+LOCATION:Eindhoven (Netherlands)
+SUMMARY:Fyne Conf 2026
+URL:https://www.papercall.io/fyneconf2026
+DESCRIPTION:CFP Opened Until: 29-June-2026\nCFP Link: https://www.papercall
+ .io/fyneconf2026\nEvent: https://conf.fyne.io
+END:VEVENT
+BEGIN:VEVENT
+UID:OWASP Global AppSec US 2026 - CFP (San Francisco)@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260629
+LOCATION:San Francisco, CA (USA)
+SUMMARY:OWASP Global AppSec US 2026 - CFP (San Francisco)
+URL:https://sessionize.com/owasp-global-appsec-us-2026-cfp-SF
+DESCRIPTION:CFP Opened Until: 29-June-2026\nCFP Link: https://sessionize.co
+ m/owasp-global-appsec-us-2026-cfp-SF\nEvent: https://owasp.glueup.com/event
+ /owasp-global-appsec-usa-2026-167174/
+END:VEVENT
+BEGIN:VEVENT
 UID:AWS Community Day - Central Asia@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260630
 LOCATION:Tashkent (Uzbekistan)
 SUMMARY:AWS Community Day - Central Asia
@@ -2607,7 +2293,7 @@ DESCRIPTION:CFP Opened Until: 30-June-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:AI horizons 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260630
 LOCATION:Prague (Czechia)
 SUMMARY:AI horizons 2026
@@ -2617,7 +2303,7 @@ DESCRIPTION:CFP Opened Until: 30-June-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:Directions for Enterprise 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260630
 LOCATION:Copenhagen (Denmark)
 SUMMARY:Directions for Enterprise 2026
@@ -2627,8 +2313,18 @@ DESCRIPTION:CFP Opened Until: 30-June-2026\nCFP Link: https://sessionize.co
  enterprise2026
 END:VEVENT
 BEGIN:VEVENT
+UID:Nerdearla México 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260630
+LOCATION:Mexico City (Mexico)
+SUMMARY:Nerdearla México 2026
+URL:https://sessionize.com/n26mx
+DESCRIPTION:CFP Opened Until: 30-June-2026\nCFP Link: https://sessionize.co
+ m/n26mx\nEvent: https://nerdearla.mx
+END:VEVENT
+BEGIN:VEVENT
 UID:Analysis, Design & Architecture Conference 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260630
 LOCATION:Melbourne (Australia)
 SUMMARY:Analysis, Design & Architecture Conference 2026
@@ -2638,7 +2334,7 @@ DESCRIPTION:CFP Opened Until: 30-June-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:ISPE Nordic Affiliate - Baltic Conference@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260701
 LOCATION:Jurmala (Latvia)
 SUMMARY:ISPE Nordic Affiliate - Baltic Conference
@@ -2648,7 +2344,7 @@ DESCRIPTION:CFP Opened Until: 01-July-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:Devopsdays Prague@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260701
 LOCATION:Prague (Czechia)
 SUMMARY:Devopsdays Prague
@@ -2658,7 +2354,7 @@ DESCRIPTION:CFP Opened Until: 01-July-2026\nCFP Link: https://www.papercall
 END:VEVENT
 BEGIN:VEVENT
 UID:next.app devcon@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260701
 LOCATION:Berlin (Germany)
 SUMMARY:next.app devcon
@@ -2668,7 +2364,7 @@ DESCRIPTION:CFP Opened Until: 01-July-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:SymfonyCon Warsaw 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260701
 LOCATION:Warsaw (Poland)
 SUMMARY:SymfonyCon Warsaw 2026
@@ -2677,8 +2373,18 @@ DESCRIPTION:CFP Opened Until: 01-July-2026\nCFP Link: https://live.symfony.
  com/2026-warsaw-con/cfp\nEvent: https://live.symfony.com/2026-warsaw-con
 END:VEVENT
 BEGIN:VEVENT
+UID:DevFest Paris 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260701
+LOCATION:Paris (France)
+SUMMARY:DevFest Paris 2026
+URL:https://conference-hall.io/devfest-paris-2026
+DESCRIPTION:CFP Opened Until: 01-July-2026\nCFP Link: https://conference-ha
+ ll.io/devfest-paris-2026\nEvent: https://devfest.gdgparis.fr/
+END:VEVENT
+BEGIN:VEVENT
 UID:Power Conference 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260714
 LOCATION:Prague (Czechia)
 SUMMARY:Power Conference 2026
@@ -2688,7 +2394,7 @@ DESCRIPTION:CFP Opened Until: 14-July-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:Hands-On Testing 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260715
 LOCATION:Online
 SUMMARY:Hands-On Testing 2026
@@ -2698,7 +2404,7 @@ DESCRIPTION:CFP Opened Until: 15-July-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:WeAreDevelopers Conference India@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260724
 LOCATION:Bengaluru (India)
 SUMMARY:WeAreDevelopers Conference India
@@ -2708,8 +2414,19 @@ DESCRIPTION:CFP Opened Until: 24-July-2026\nCFP Link: https://sessionize.co
  .com/conference-india
 END:VEVENT
 BEGIN:VEVENT
+UID:Days of Knowledge ANZ 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260731
+LOCATION:Melbourne (Australia)
+SUMMARY:Days of Knowledge ANZ 2026
+URL:https://sessionize.com/days-of-knowledge-anz-2026
+DESCRIPTION:CFP Opened Until: 31-July-2026\nCFP Link: https://sessionize.co
+ m/days-of-knowledge-anz-2026\nEvent: https://directionsforpartners.com/doka
+ nz2026
+END:VEVENT
+BEGIN:VEVENT
 UID:Percona Live Amsterdam@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260731
 LOCATION:Amsterdam (Netherlands)
 SUMMARY:Percona Live Amsterdam
@@ -2719,7 +2436,7 @@ DESCRIPTION:CFP Opened Until: 31-July-2026\nCFP Link: https://sessionize.co
 END:VEVENT
 BEGIN:VEVENT
 UID:Droidcon & Fluttercon Kenya 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260731
 LOCATION:Nairobi (Kenya)
 SUMMARY:Droidcon & Fluttercon Kenya 2026
@@ -2728,8 +2445,29 @@ DESCRIPTION:CFP Opened Until: 31-July-2026\nCFP Link: https://sessionize.co
  m/droidcon-fluttercon-kenya-2026\nEvent: https://droidcon.co.ke/
 END:VEVENT
 BEGIN:VEVENT
+UID:PNW Day of Data 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260731
+LOCATION:Washington D.C. (USA)
+SUMMARY:PNW Day of Data 2026
+URL:https://sessionize.com/pnw-day-of-data-20261107
+DESCRIPTION:CFP Opened Until: 31-July-2026\nCFP Link: https://sessionize.co
+ m/pnw-day-of-data-20261107\nEvent: https://dayofdata.org/2026-11-07-dayofda
+ ta1149/
+END:VEVENT
+BEGIN:VEVENT
+UID:AppSec Days India 2026 Virtual Conference@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260731
+LOCATION:Online
+SUMMARY:AppSec Days India 2026 Virtual Conference
+URL:https://sessionize.com/owasp-global-appsec-india-2026-cfp
+DESCRIPTION:CFP Opened Until: 31-July-2026\nCFP Link: https://sessionize.co
+ m/owasp-global-appsec-india-2026-cfp\nEvent: https://india.appsecdays.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:BSides Brighton@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260801
 LOCATION:Brighton (UK)
 SUMMARY:BSides Brighton
@@ -2739,7 +2477,7 @@ DESCRIPTION:CFP Opened Until: 01-August-2026\nCFP Link: https://sessionize.
 END:VEVENT
 BEGIN:VEVENT
 UID:YYC DataCon 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260801
 LOCATION:Calgary (Canada)
 SUMMARY:YYC DataCon 2026
@@ -2749,7 +2487,7 @@ DESCRIPTION:CFP Opened Until: 01-August-2026\nCFP Link: https://sessionize.
 END:VEVENT
 BEGIN:VEVENT
 UID:BSides Zadar 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260805
 LOCATION:Zadar (Croatia)
 SUMMARY:BSides Zadar 2026
@@ -2759,7 +2497,7 @@ DESCRIPTION:CFP Opened Until: 05-August-2026\nCFP Link: https://sessionize.
 END:VEVENT
 BEGIN:VEVENT
 UID:Conf42 Observability 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260810
 LOCATION:Online
 SUMMARY:Conf42 Observability 2026
@@ -2769,7 +2507,7 @@ DESCRIPTION:CFP Opened Until: 10-August-2026\nCFP Link: https://www.paperca
 END:VEVENT
 BEGIN:VEVENT
 UID:NIC 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260810
 LOCATION:Oslo (Norway)
 SUMMARY:NIC 2026
@@ -2778,8 +2516,18 @@ DESCRIPTION:CFP Opened Until: 10-August-2026\nCFP Link: https://sessionize.
  com/nic-2026\nEvent: https://www.nicconf.com
 END:VEVENT
 BEGIN:VEVENT
+UID:React Day Berlin@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260812
+LOCATION:Berlin (Germany)
+SUMMARY:React Day Berlin
+URL:https://gitnation.com/events/react-day-berlin-2026/cfp
+DESCRIPTION:CFP Opened Until: 12-August-2026\nCFP Link: https://gitnation.c
+ om/events/react-day-berlin-2026/cfp\nEvent: https://reactday.berlin
+END:VEVENT
+BEGIN:VEVENT
 UID:DevDay 2026 - Alchemy@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260815
 LOCATION:Mons (Belgium)
 SUMMARY:DevDay 2026 - Alchemy
@@ -2789,7 +2537,7 @@ DESCRIPTION:CFP Opened Until: 15-August-2026\nCFP Link: https://sessionize.
 END:VEVENT
 BEGIN:VEVENT
 UID:DevTalks Cluj Napoca 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260816
 LOCATION:Cluj-Napoca (Romania)
 SUMMARY:DevTalks Cluj Napoca 2026
@@ -2800,7 +2548,7 @@ DESCRIPTION:CFP Opened Until: 16-August-2026\nCFP Link: https://www.paperca
 END:VEVENT
 BEGIN:VEVENT
 UID:Governance & Security Summit 19.-20. Januar 2027@dca-2027
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260820
 LOCATION:Online
 SUMMARY:Governance & Security Summit 19.-20. Januar 2027
@@ -2811,7 +2559,7 @@ DESCRIPTION:CFP Opened Until: 20-August-2026\nCFP Link: https://sessionize.
 END:VEVENT
 BEGIN:VEVENT
 UID:Global Data & AI Virtual Tech Conference 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260822
 LOCATION:Online
 SUMMARY:Global Data & AI Virtual Tech Conference 2026
@@ -2821,7 +2569,7 @@ DESCRIPTION:CFP Opened Until: 22-August-2026\nCFP Link: https://sessionize.
 END:VEVENT
 BEGIN:VEVENT
 UID:Conf42 AI Agents 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260824
 LOCATION:Online
 SUMMARY:Conf42 AI Agents 2026
@@ -2831,7 +2579,7 @@ DESCRIPTION:CFP Opened Until: 24-August-2026\nCFP Link: https://www.paperca
 END:VEVENT
 BEGIN:VEVENT
 UID:Brains on Silicon@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260827
 LOCATION:Dresden (Germany)
 SUMMARY:Brains on Silicon
@@ -2840,8 +2588,18 @@ DESCRIPTION:CFP Opened Until: 27-August-2026\nCFP Link: https://sessionize.
  com/brains-on-silicon\nEvent: https://www.brainsonsilicon.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:AzureOnBeer 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260831
+LOCATION:Vicenza (Italy)
+SUMMARY:AzureOnBeer 2026
+URL:https://sessionize.com/azureonbeer-2026
+DESCRIPTION:CFP Opened Until: 31-August-2026\nCFP Link: https://sessionize.
+ com/azureonbeer-2026\nEvent: https://azureonbeer.azmv.it/
+END:VEVENT
+BEGIN:VEVENT
 UID:ValuSignal 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260831
 LOCATION:Online
 SUMMARY:ValuSignal 2026
@@ -2850,8 +2608,19 @@ DESCRIPTION:CFP Opened Until: 31-August-2026\nCFP Link: https://sessionize.
  com/valusignal-2026\nEvent: http://www.valusignal.com
 END:VEVENT
 BEGIN:VEVENT
+UID:Birmingham Tech Week 2026: Scale Up Summit@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260831
+LOCATION:Birmingham (UK)
+SUMMARY:Birmingham Tech Week 2026: Scale Up Summit
+URL:https://www.papercall.io/btw2026scaleupsummit
+DESCRIPTION:CFP Opened Until: 31-August-2026\nCFP Link: https://www.paperca
+ ll.io/btw2026scaleupsummit\nEvent: https://birminghamtechweek.com/events/sc
+ aleup-summit-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:Birmingham Tech Week 2026: FairTech@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260831
 LOCATION:Birmingham (UK)
 SUMMARY:Birmingham Tech Week 2026: FairTech
@@ -2862,7 +2631,7 @@ DESCRIPTION:CFP Opened Until: 31-August-2026\nCFP Link: https://www.paperca
 END:VEVENT
 BEGIN:VEVENT
 UID:Birmingham Tech Week 2026: AI Symposium@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260831
 LOCATION:Birmingham (UK)
 SUMMARY:Birmingham Tech Week 2026: AI Symposium
@@ -2872,8 +2641,18 @@ DESCRIPTION:CFP Opened Until: 31-August-2026\nCFP Link: https://www.paperca
  ymposium-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:Web Rebels 2027@dca-2027
+DTSTAMP:20260412T074514
+DTSTART:20260831
+LOCATION:Oslo (Norway)
+SUMMARY:Web Rebels 2027
+URL:https://sessionize.com/web-rebels-2027
+DESCRIPTION:CFP Opened Until: 31-August-2026\nCFP Link: https://sessionize.
+ com/web-rebels-2027\nEvent: https://webrebels.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:HoneyCON26@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260901
 LOCATION:Guadalajara (Spain)
 SUMMARY:HoneyCON26
@@ -2883,7 +2662,7 @@ DESCRIPTION:CFP Opened Until: 01-September-2026\nCFP Link: https://www.pape
 END:VEVENT
 BEGIN:VEVENT
 UID:Conf42 DevSecOps 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260914
 LOCATION:Online
 SUMMARY:Conf42 DevSecOps 2026
@@ -2892,8 +2671,29 @@ DESCRIPTION:CFP Opened Until: 14-September-2026\nCFP Link: https://www.pape
  rcall.io/conf42-devsecops-2026\nEvent: https://www.conf42.com/devsecops2026
 END:VEVENT
 BEGIN:VEVENT
+UID:BSides Bloomington 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260915
+LOCATION:Bloomington, IN (USA)
+SUMMARY:BSides Bloomington 2026
+URL:https://www.papercall.io/bsidesbloomington2026
+DESCRIPTION:CFP Opened Until: 15-September-2026\nCFP Link: https://www.pape
+ rcall.io/bsidesbloomington2026\nEvent: https://bsidesbloomington.org
+END:VEVENT
+BEGIN:VEVENT
+UID:Directions EMEA 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20260915
+LOCATION:Paris (France)
+SUMMARY:Directions EMEA 2026
+URL:https://sessionize.com/directions-emea-2026
+DESCRIPTION:CFP Opened Until: 15-September-2026\nCFP Link: https://sessioni
+ ze.com/directions-emea-2026\nEvent: https://www.directionsforpartners.com/e
+ mea2026
+END:VEVENT
+BEGIN:VEVENT
 UID:AI Poland@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260915
 LOCATION:Warsaw (Poland)
 SUMMARY:AI Poland
@@ -2905,7 +2705,7 @@ DESCRIPTION:CFP Opened Until: 15-September-2026\nCFP Link: https://docs.goo
 END:VEVENT
 BEGIN:VEVENT
 UID:JS Poland@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260915
 LOCATION:Warsaw (Poland)
 SUMMARY:JS Poland
@@ -2917,7 +2717,7 @@ DESCRIPTION:CFP Opened Until: 15-September-2026\nCFP Link: https://docs.goo
 END:VEVENT
 BEGIN:VEVENT
 UID:NG Poland@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260915
 LOCATION:Warsaw (Poland)
 SUMMARY:NG Poland
@@ -2929,7 +2729,7 @@ DESCRIPTION:CFP Opened Until: 15-September-2026\nCFP Link: https://docs.goo
 END:VEVENT
 BEGIN:VEVENT
 UID:Power BI Summit 16. - 17. Februar 2027@dca-2027
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260917
 LOCATION:Online
 SUMMARY:Power BI Summit 16. - 17. Februar 2027
@@ -2940,7 +2740,7 @@ DESCRIPTION:CFP Opened Until: 17-September-2026\nCFP Link: https://sessioni
 END:VEVENT
 BEGIN:VEVENT
 UID:Birmingham Tech Week 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260918
 LOCATION:Birmingham (UK)
 SUMMARY:Birmingham Tech Week 2026
@@ -2950,7 +2750,7 @@ DESCRIPTION:CFP Opened Until: 18-September-2026\nCFP Link: https://www.pape
 END:VEVENT
 BEGIN:VEVENT
 UID:Birmingham Tech Week 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260918
 LOCATION:Birmingham (UK)
 SUMMARY:Birmingham Tech Week 2026
@@ -2960,7 +2760,7 @@ DESCRIPTION:CFP Opened Until: 18-September-2026\nCFP Link: https://www.pape
 END:VEVENT
 BEGIN:VEVENT
 UID:Conf42 Prompt Engineering 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260928
 LOCATION:Online
 SUMMARY:Conf42 Prompt Engineering 2026
@@ -2971,7 +2771,7 @@ DESCRIPTION:CFP Opened Until: 28-September-2026\nCFP Link: https://www.pape
 END:VEVENT
 BEGIN:VEVENT
 UID:Apidays London@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260929
 LOCATION:London (UK)
 SUMMARY:Apidays London
@@ -2981,7 +2781,7 @@ DESCRIPTION:CFP Opened Until: 29-September-2026\nCFP Link: https://apidays.
 END:VEVENT
 BEGIN:VEVENT
 UID:The AI Conf@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20260930
 LOCATION:Barcelona (Spain)
 SUMMARY:The AI Conf
@@ -2991,7 +2791,7 @@ DESCRIPTION:CFP Opened Until: 30-September-2026\nCFP Link: https://theconf.
 END:VEVENT
 BEGIN:VEVENT
 UID:SREday Amsterdam 2026 Q4@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261001
 LOCATION:Amsterdam (Netherlands)
 SUMMARY:SREday Amsterdam 2026 Q4
@@ -3002,7 +2802,7 @@ DESCRIPTION:CFP Opened Until: 01-October-2026\nCFP Link: https://www.paperc
 END:VEVENT
 BEGIN:VEVENT
 UID:PUSH UX@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261001
 LOCATION:Munich (Germany)
 SUMMARY:PUSH UX
@@ -3012,7 +2812,7 @@ DESCRIPTION:CFP Opened Until: 01-October-2026\nCFP Link: https://push-confe
 END:VEVENT
 BEGIN:VEVENT
 UID:Triangle InfoSeCon 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261002
 LOCATION:Raleigh, NC (USA)
 SUMMARY:Triangle InfoSeCon 2026
@@ -3021,8 +2821,18 @@ DESCRIPTION:CFP Opened Until: 02-October-2026\nCFP Link: https://sessionize
  .com/triangle-infosecon-2026\nEvent: https://www.triangleinfosecon.com
 END:VEVENT
 BEGIN:VEVENT
+UID:Iowa Code Camp Fall 2026@dca-2026
+DTSTAMP:20260412T074514
+DTSTART:20261002
+LOCATION:Iowa (USA)
+SUMMARY:Iowa Code Camp Fall 2026
+URL:https://sessionize.com/iowa-code-camp-fall-2026
+DESCRIPTION:CFP Opened Until: 02-October-2026\nCFP Link: https://sessionize
+ .com/iowa-code-camp-fall-2026\nEvent: https://iowacodecamp.com
+END:VEVENT
+BEGIN:VEVENT
 UID:Conf42 Platform Engineering 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261005
 LOCATION:Online
 SUMMARY:Conf42 Platform Engineering 2026
@@ -3033,7 +2843,7 @@ DESCRIPTION:CFP Opened Until: 05-October-2026\nCFP Link: https://www.paperc
 END:VEVENT
 BEGIN:VEVENT
 UID:NextGen Intelligence Conference: Data, Cloud & AI@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261009
 LOCATION:London (UK)
 SUMMARY:NextGen Intelligence Conference: Data, Cloud & AI
@@ -3043,7 +2853,7 @@ DESCRIPTION:CFP Opened Until: 09-October-2026\nCFP Link: https://techaiconf
 END:VEVENT
 BEGIN:VEVENT
 UID:Global Summit on Data Science and Cloud Computing@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261015
 LOCATION:Rome (Italy)
 SUMMARY:Global Summit on Data Science and Cloud Computing
@@ -3054,7 +2864,7 @@ DESCRIPTION:CFP Opened Until: 15-October-2026\nCFP Link: https://datascienc
 END:VEVENT
 BEGIN:VEVENT
 UID:North American M365 Summit 16.- 17. March 2027@dca-2027
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261017
 LOCATION:Online
 SUMMARY:North American M365 Summit 16.- 17. March 2027
@@ -3065,7 +2875,7 @@ DESCRIPTION:CFP Opened Until: 17-October-2026\nCFP Link: https://sessionize
 END:VEVENT
 BEGIN:VEVENT
 UID:DevCon 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261018
 LOCATION:Bucharest (Romania)
 SUMMARY:DevCon 2026
@@ -3075,7 +2885,7 @@ DESCRIPTION:CFP Opened Until: 18-October-2026\nCFP Link: https://www.paperc
 END:VEVENT
 BEGIN:VEVENT
 UID:Conf42 MLOps 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261019
 LOCATION:Online
 SUMMARY:Conf42 MLOps 2026
@@ -3085,7 +2895,7 @@ DESCRIPTION:CFP Opened Until: 19-October-2026\nCFP Link: https://www.paperc
 END:VEVENT
 BEGIN:VEVENT
 UID:Apidays Australia@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261027
 LOCATION:Melbourne (Australia)
 SUMMARY:Apidays Australia
@@ -3095,7 +2905,7 @@ DESCRIPTION:CFP Opened Until: 27-October-2026\nCFP Link: https://apidays.ty
 END:VEVENT
 BEGIN:VEVENT
 UID:Conf42: Chaos Engineering 2026@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261102
 LOCATION:Online
 SUMMARY:Conf42: Chaos Engineering 2026
@@ -3105,7 +2915,7 @@ DESCRIPTION:CFP Opened Until: 02-November-2026\nCFP Link: https://www.paper
 END:VEVENT
 BEGIN:VEVENT
 UID:Apidays Paris@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261130
 LOCATION:Paris (France)
 SUMMARY:Apidays Paris
@@ -3115,7 +2925,7 @@ DESCRIPTION:CFP Opened Until: 30-November-2026\nCFP Link: https://apidays.t
 END:VEVENT
 BEGIN:VEVENT
 UID:"12 Reasons Why" with Tech Experts  - Season 2@dca-2026
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261130
 LOCATION:Online
 SUMMARY:"12 Reasons Why" with Tech Experts  - Season 2
@@ -3126,7 +2936,7 @@ DESCRIPTION:CFP Opened Until: 30-November-2026\nCFP Link: https://sessioniz
 END:VEVENT
 BEGIN:VEVENT
 UID:AI & Copilot Summit 01.-02. Juni 2027@dca-2027
-DTSTAMP:20260324T132935
+DTSTAMP:20260412T074514
 DTSTART:20261221
 LOCATION:Online
 SUMMARY:AI & Copilot Summit 01.-02. Juni 2027
